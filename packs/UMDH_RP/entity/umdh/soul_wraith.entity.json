@@ -1,0 +1,35 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:soul_wraith",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/soul_wraith"
+      },
+      "geometry": {
+        "default": "geometry.umdh.wraith"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "float": "animation.umdh.wraith.float",
+        "look": "animation.umdh.humanoid.look",
+        "controller": "controller.animation.umdh.wraith"
+      },
+      "scripts": {
+        "animate": [
+          "float",
+          "look"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#4b2e83",
+        "overlay_color": "#8f5be0"
+      }
+    }
+  }
+}

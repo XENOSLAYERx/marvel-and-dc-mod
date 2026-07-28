@@ -1,0 +1,34 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Ultimate Marvel & DC Heroes Resources",
+    "description": "Suit textures, mob models, particles and sound events.",
+    "uuid": "2b1f674b-fc3a-5370-9867-248d60068ace",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      80
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "4b7e3125-1c9e-5bdd-b6e8-56fc791709bd",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Ultimate Marvel & DC Heroes"
+    ]
+  }
+}

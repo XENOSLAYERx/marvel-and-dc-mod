@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:pack_uru_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "priority": 0,
+    "pattern": [
+      "III",
+      "III",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "umdh:uru_ingot"
+      }
+    },
+    "result": {
+      "item": "umdh:uru_block",
+      "count": 1
+    }
+  }
+}

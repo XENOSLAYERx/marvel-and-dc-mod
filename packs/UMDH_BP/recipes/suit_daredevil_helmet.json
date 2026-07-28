@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:suit_daredevil_helmet"
+    },
+    "tags": [
+      "hero_forge"
+    ],
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA"
+    ],
+    "key": {
+      "A": {
+        "item": "umdh:bat_alloy"
+      },
+      "B": {
+        "item": "umdh:hero_token"
+      }
+    },
+    "result": {
+      "item": "umdh:daredevil_helmet",
+      "count": 1
+    }
+  }
+}

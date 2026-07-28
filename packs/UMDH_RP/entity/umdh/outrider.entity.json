@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:outrider",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/outrider"
+      },
+      "geometry": {
+        "default": "geometry.umdh.beast"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "walk": "animation.umdh.beast.walk",
+        "controller": "controller.animation.umdh.beast"
+      },
+      "scripts": {
+        "animate": [
+          "walk"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#4a4a3a",
+        "overlay_color": "#2a2a1a"
+      }
+    }
+  }
+}

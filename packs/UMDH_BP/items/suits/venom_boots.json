@@ -1,0 +1,49 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "umdh:venom_boots",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.boots"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "\u00a7bVenom Boots"
+      },
+      "minecraft:icon": {
+        "texture": "umdh_venom_boots"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": {
+        "slot": "slot.armor.feet",
+        "protection": 4
+      },
+      "minecraft:durability": {
+        "max_durability": 1200
+      },
+      "minecraft:enchantable": {
+        "value": 17,
+        "slot": "armor_feet"
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "umdh:suit_fragment"
+            ],
+            "repair_amount": 300
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": [
+          "umdh:hero_armor",
+          "umdh:suit_venom"
+        ]
+      },
+      "minecraft:hand_equipped": false
+    }
+  }
+}

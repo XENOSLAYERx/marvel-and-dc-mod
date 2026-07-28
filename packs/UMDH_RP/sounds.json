@@ -1,0 +1,954 @@
+{
+  "entity_sounds": {
+    "entities": {
+      "umdh:shield_agent": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:shield_commando": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:shield_medic": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:avengers_recruit": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:stark_security_drone": {
+        "volume": 1.0,
+        "pitch": [
+          0.7,
+          1.0
+        ],
+        "events": {
+          "hurt": "random.break",
+          "death": "random.explode",
+          "ambient": "random.click"
+        }
+      },
+      "umdh:wakandan_warrior": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:dora_milaje": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:asgardian_einherjar": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:sanctum_acolyte": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:sanctum_guardian": {
+        "volume": 1.0,
+        "pitch": [
+          0.7,
+          1.0
+        ],
+        "events": {
+          "hurt": "random.break",
+          "death": "random.explode",
+          "ambient": "random.click"
+        }
+      },
+      "umdh:xmen_trainee": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:atlantean_guard": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:atlantean_trident_guard": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:amazon_warrior": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:amazon_archer": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:lantern_corps_member": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:lantern_construct": {
+        "volume": 1.0,
+        "pitch": [
+          0.7,
+          1.0
+        ],
+        "events": {
+          "hurt": "random.break",
+          "death": "random.explode",
+          "ambient": "random.click"
+        }
+      },
+      "umdh:justice_league_cadet": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:bat_family_recruit": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:titans_trainee": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:metropolis_officer": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:gotham_swat": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:star_labs_technician": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:kryptonian_sentry": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:khonshu_avatar": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.vex.hurt",
+          "death": "mob.vex.death",
+          "ambient": "mob.vex.ambient"
+        }
+      },
+      "umdh:mystic_duplicate": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:loki_illusion": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.villager.hurt",
+          "death": "mob.villager.death",
+          "ambient": "mob.villager.idle"
+        }
+      },
+      "umdh:soul_wraith": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.vex.hurt",
+          "death": "mob.vex.death",
+          "ambient": "mob.vex.ambient"
+        }
+      },
+      "umdh:beast_wolf": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.wolf.hurt",
+          "death": "mob.wolf.death",
+          "ambient": "mob.wolf.growl"
+        }
+      },
+      "umdh:hyena": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.wolf.hurt",
+          "death": "mob.wolf.death",
+          "ambient": "mob.wolf.growl"
+        }
+      },
+      "umdh:giant_ant": {
+        "volume": 1.0,
+        "pitch": [
+          1.0,
+          1.4
+        ],
+        "events": {
+          "hurt": "mob.bee.hurt",
+          "death": "mob.bee.death",
+          "ambient": "mob.bee.loop"
+        }
+      },
+      "umdh:giant_wasp": {
+        "volume": 1.0,
+        "pitch": [
+          1.0,
+          1.4
+        ],
+        "events": {
+          "hurt": "mob.bee.hurt",
+          "death": "mob.bee.death",
+          "ambient": "mob.bee.loop"
+        }
+      },
+      "umdh:bat_swarm_unit": {
+        "volume": 1.0,
+        "pitch": [
+          1.0,
+          1.4
+        ],
+        "events": {
+          "hurt": "mob.bee.hurt",
+          "death": "mob.bee.death",
+          "ambient": "mob.bee.loop"
+        }
+      },
+      "umdh:hydra_soldier": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:hydra_elite": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:hydra_flamer": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:aim_scientist": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:chitauri_soldier": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:chitauri_gunner": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:chitauri_commander": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:chitauri_leviathan_spawn": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.wolf.hurt",
+          "death": "mob.wolf.death",
+          "ambient": "mob.wolf.growl"
+        }
+      },
+      "umdh:ultron_drone": {
+        "volume": 1.0,
+        "pitch": [
+          0.7,
+          1.0
+        ],
+        "events": {
+          "hurt": "random.break",
+          "death": "random.explode",
+          "ambient": "random.click"
+        }
+      },
+      "umdh:ultron_sentry": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:ultron_swarmer": {
+        "volume": 1.0,
+        "pitch": [
+          0.7,
+          1.0
+        ],
+        "events": {
+          "hurt": "random.break",
+          "death": "random.explode",
+          "ambient": "random.click"
+        }
+      },
+      "umdh:hand_ninja": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:symbiote_spawn": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:frost_giant": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:dark_elf": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:outrider": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.wolf.hurt",
+          "death": "mob.wolf.death",
+          "ambient": "mob.wolf.growl"
+        }
+      },
+      "umdh:sinister_thug": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:joker_thug": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:joker_bomber": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:harley_goon": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:penguin_henchman": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:bane_venom_thug": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:arkham_inmate": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:scarecrow_fear_wraith": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.vex.hurt",
+          "death": "mob.vex.death",
+          "ambient": "mob.vex.ambient"
+        }
+      },
+      "umdh:lexcorp_robot": {
+        "volume": 1.0,
+        "pitch": [
+          0.7,
+          1.0
+        ],
+        "events": {
+          "hurt": "random.break",
+          "death": "random.explode",
+          "ambient": "random.click"
+        }
+      },
+      "umdh:lexcorp_enforcer": {
+        "volume": 1.0,
+        "pitch": [
+          0.7,
+          1.0
+        ],
+        "events": {
+          "hurt": "random.break",
+          "death": "random.explode",
+          "ambient": "random.click"
+        }
+      },
+      "umdh:brainiac_drone": {
+        "volume": 1.0,
+        "pitch": [
+          0.7,
+          1.0
+        ],
+        "events": {
+          "hurt": "random.break",
+          "death": "random.explode",
+          "ambient": "random.click"
+        }
+      },
+      "umdh:parademon": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:parademon_brute": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:apokoliptian_hound": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.wolf.hurt",
+          "death": "mob.wolf.death",
+          "ambient": "mob.wolf.growl"
+        }
+      },
+      "umdh:doomsday_spawn": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:alien_invader": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:meteor_horror": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.wolf.hurt",
+          "death": "mob.wolf.death",
+          "ambient": "mob.wolf.growl"
+        }
+      },
+      "umdh:intergang_soldier": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:kryptonite_thug": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:sanctuary_cultist": {
+        "volume": 1.0,
+        "pitch": [
+          0.85,
+          1.15
+        ],
+        "events": {
+          "hurt": "mob.zombie.hurt",
+          "death": "mob.zombie.death",
+          "ambient": "mob.zombie.say"
+        }
+      },
+      "umdh:thanos": {
+        "volume": 1.2,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "hurt": "mob.wither.hurt",
+          "death": "mob.wither.death",
+          "ambient": "mob.wither.ambient"
+        }
+      },
+      "umdh:ultron_prime": {
+        "volume": 1.2,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "hurt": "mob.wither.hurt",
+          "death": "mob.wither.death",
+          "ambient": "mob.wither.ambient"
+        }
+      },
+      "umdh:loki_boss": {
+        "volume": 1.2,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "hurt": "mob.wither.hurt",
+          "death": "mob.wither.death",
+          "ambient": "mob.wither.ambient"
+        }
+      },
+      "umdh:hela": {
+        "volume": 1.2,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "hurt": "mob.wither.hurt",
+          "death": "mob.wither.death",
+          "ambient": "mob.wither.ambient"
+        }
+      },
+      "umdh:kang": {
+        "volume": 1.2,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "hurt": "mob.wither.hurt",
+          "death": "mob.wither.death",
+          "ambient": "mob.wither.ambient"
+        }
+      },
+      "umdh:darkseid_boss": {
+        "volume": 1.2,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "hurt": "mob.wither.hurt",
+          "death": "mob.wither.death",
+          "ambient": "mob.wither.ambient"
+        }
+      },
+      "umdh:doomsday": {
+        "volume": 1.2,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "hurt": "mob.wither.hurt",
+          "death": "mob.wither.death",
+          "ambient": "mob.wither.ambient"
+        }
+      },
+      "umdh:brainiac": {
+        "volume": 1.2,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "hurt": "mob.wither.hurt",
+          "death": "mob.wither.death",
+          "ambient": "mob.wither.ambient"
+        }
+      },
+      "umdh:ares": {
+        "volume": 1.2,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "hurt": "mob.wither.hurt",
+          "death": "mob.wither.death",
+          "ambient": "mob.wither.ambient"
+        }
+      },
+      "umdh:reverse_flash_boss": {
+        "volume": 1.2,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "hurt": "mob.wither.hurt",
+          "death": "mob.wither.death",
+          "ambient": "mob.wither.ambient"
+        }
+      }
+    }
+  }
+}

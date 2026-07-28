@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "umdh:infinity_from_antilife"
+    },
+    "tags": [
+      "cosmic_forge"
+    ],
+    "ingredients": [
+      {
+        "item": "umdh:anti_life_shard"
+      },
+      {
+        "item": "umdh:cosmic_shard"
+      },
+      {
+        "item": "umdh:cosmic_shard"
+      },
+      {
+        "item": "umdh:cosmic_shard"
+      },
+      {
+        "item": "umdh:cosmic_shard"
+      }
+    ],
+    "result": {
+      "item": "umdh:infinity_fragment",
+      "count": 1
+    }
+  }
+}

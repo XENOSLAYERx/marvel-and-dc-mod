@@ -1,0 +1,32 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:scatter_feature": {
+    "description": {
+      "identifier": "umdh:adamantium_ore_scatter"
+    },
+    "places_feature": "umdh:adamantium_ore_feature",
+    "iterations": 2,
+    "scatter_chance": 60.0,
+    "x": {
+      "distribution": "uniform",
+      "extent": [
+        0,
+        15
+      ]
+    },
+    "y": {
+      "distribution": "uniform",
+      "extent": [
+        -60,
+        -8
+      ]
+    },
+    "z": {
+      "distribution": "uniform",
+      "extent": [
+        0,
+        15
+      ]
+    }
+  }
+}

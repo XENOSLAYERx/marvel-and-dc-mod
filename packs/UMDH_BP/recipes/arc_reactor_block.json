@@ -1,0 +1,30 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:arc_reactor_block"
+    },
+    "tags": [
+      "crafting_table",
+      "hero_forge"
+    ],
+    "priority": 0,
+    "pattern": [
+      "III",
+      "IAI",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_block"
+      },
+      "A": {
+        "item": "umdh:arc_reactor"
+      }
+    },
+    "result": {
+      "item": "umdh:arc_reactor_block",
+      "count": 1
+    }
+  }
+}

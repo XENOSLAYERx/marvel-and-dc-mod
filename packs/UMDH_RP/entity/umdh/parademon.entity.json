@@ -1,0 +1,39 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:parademon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/parademon"
+      },
+      "geometry": {
+        "default": "geometry.umdh.winged"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "walk": "animation.umdh.humanoid.walk",
+        "idle": "animation.umdh.humanoid.idle",
+        "look": "animation.umdh.humanoid.look",
+        "flap": "animation.umdh.wings.flap",
+        "controller": "controller.animation.umdh.winged"
+      },
+      "scripts": {
+        "animate": [
+          "walk",
+          "idle",
+          "look",
+          "flap"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#4a3a2a",
+        "overlay_color": "#2a1a10"
+      }
+    }
+  }
+}

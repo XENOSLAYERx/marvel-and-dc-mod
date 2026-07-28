@@ -1,0 +1,20 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "umdh:unpack_nth_metal_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "umdh:nth_metal_block"
+      }
+    ],
+    "result": {
+      "item": "umdh:nth_metal",
+      "count": 9
+    }
+  }
+}

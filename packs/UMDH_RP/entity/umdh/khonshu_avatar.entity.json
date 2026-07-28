@@ -1,0 +1,35 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:khonshu_avatar",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/khonshu_avatar"
+      },
+      "geometry": {
+        "default": "geometry.umdh.wraith"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "float": "animation.umdh.wraith.float",
+        "look": "animation.umdh.humanoid.look",
+        "controller": "controller.animation.umdh.wraith"
+      },
+      "scripts": {
+        "animate": [
+          "float",
+          "look"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#f2f2f2",
+        "overlay_color": "#cfcfcf"
+      }
+    }
+  }
+}

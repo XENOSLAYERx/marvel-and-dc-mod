@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:apokolips_stone"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "priority": 0,
+    "pattern": [
+      "BB",
+      "BB"
+    ],
+    "key": {
+      "B": {
+        "item": "minecraft:blackstone"
+      }
+    },
+    "result": {
+      "item": "umdh:apokolips_stone",
+      "count": 4
+    }
+  }
+}

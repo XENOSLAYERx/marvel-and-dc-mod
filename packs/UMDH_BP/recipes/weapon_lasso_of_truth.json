@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:weapon_lasso_of_truth"
+    },
+    "tags": [
+      "cosmic_forge"
+    ],
+    "priority": 0,
+    "pattern": [
+      " A ",
+      " A ",
+      " B "
+    ],
+    "key": {
+      "A": {
+        "item": "umdh:amazonium"
+      },
+      "B": {
+        "item": "umdh:upgrade_core"
+      }
+    },
+    "result": {
+      "item": "umdh:lasso_of_truth",
+      "count": 1
+    }
+  }
+}

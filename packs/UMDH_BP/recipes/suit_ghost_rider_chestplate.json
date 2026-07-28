@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:suit_ghost_rider_chestplate"
+    },
+    "tags": [
+      "cosmic_forge"
+    ],
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {
+        "item": "umdh:nth_metal"
+      },
+      "B": {
+        "item": "umdh:cosmic_shard"
+      }
+    },
+    "result": {
+      "item": "umdh:ghost_rider_chestplate",
+      "count": 1
+    }
+  }
+}

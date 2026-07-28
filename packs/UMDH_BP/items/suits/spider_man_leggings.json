@@ -1,0 +1,49 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "umdh:spider_man_leggings",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.leggings"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "\u00a7aSpider-Man Leggings"
+      },
+      "minecraft:icon": {
+        "texture": "umdh_spider_man_leggings"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": {
+        "slot": "slot.armor.legs",
+        "protection": 4
+      },
+      "minecraft:durability": {
+        "max_durability": 940
+      },
+      "minecraft:enchantable": {
+        "value": 14,
+        "slot": "armor_legs"
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "umdh:suit_fragment"
+            ],
+            "repair_amount": 235
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": [
+          "umdh:hero_armor",
+          "umdh:suit_spider_man"
+        ]
+      },
+      "minecraft:hand_equipped": false
+    }
+  }
+}

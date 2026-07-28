@@ -1,0 +1,1158 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "umdh.power.generic": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/orb",
+          "volume": 0.8,
+          "pitch": 1.4,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.repulsor": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/blaze/shoot",
+          "volume": 0.9,
+          "pitch": 1.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.unibeam": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/blaze/shoot",
+          "volume": 1.0,
+          "pitch": 0.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.unibeam.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/explode",
+          "volume": 0.5,
+          "pitch": 1.6
+        }
+      ]
+    },
+    "umdh.missile": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/bow",
+          "volume": 1.0,
+          "pitch": 0.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.thrusters": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/ghast/fireball",
+          "volume": 0.6,
+          "pitch": 1.9,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.web": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/bow",
+          "volume": 0.7,
+          "pitch": 1.9,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.web_trap": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/glass",
+          "volume": 0.6,
+          "pitch": 1.8,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.web_swing": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/bow",
+          "volume": 0.5,
+          "pitch": 2.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.impact": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/explode",
+          "volume": 0.8,
+          "pitch": 1.5,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.impact.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/anvil_land",
+          "volume": 0.5,
+          "pitch": 1.2
+        }
+      ]
+    },
+    "umdh.venom_blast": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/explode",
+          "volume": 0.5,
+          "pitch": 1.9,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.venom_blast.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/click",
+          "volume": 0.7,
+          "pitch": 2.0
+        }
+      ]
+    },
+    "umdh.shield_throw": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/anvil_land",
+          "volume": 0.7,
+          "pitch": 1.8,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.shield_up": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/anvil_land",
+          "volume": 0.6,
+          "pitch": 1.4,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.rally": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/levelup",
+          "volume": 0.9,
+          "pitch": 1.1,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.leap": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/bow",
+          "volume": 0.5,
+          "pitch": 1.4,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.hammer_throw": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/anvil_land",
+          "volume": 0.9,
+          "pitch": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.thunder": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "ambient/weather/thunder",
+          "volume": 0.9,
+          "pitch": 1.4,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.thunder_clap": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "ambient/weather/thunder",
+          "volume": 0.7,
+          "pitch": 1.9,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.storm": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "ambient/weather/thunder",
+          "volume": 0.5,
+          "pitch": 2.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.throw": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/bow",
+          "volume": 0.9,
+          "pitch": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.roar": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/enderdragon/growl",
+          "volume": 0.9,
+          "pitch": 1.4,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.magic_cast": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/evocation_illager/cast_spell",
+          "volume": 0.9,
+          "pitch": 1.2,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.portal": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/endermen/portal",
+          "volume": 0.9,
+          "pitch": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.hex": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/evocation_illager/prepare_attack",
+          "volume": 0.9,
+          "pitch": 1.3,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.kinetic": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/explode",
+          "volume": 0.7,
+          "pitch": 1.8,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.claw": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/cat/hiss",
+          "volume": 0.7,
+          "pitch": 0.8,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.claw.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/break",
+          "volume": 0.5,
+          "pitch": 1.8
+        }
+      ]
+    },
+    "umdh.pounce": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/cat/hiss",
+          "volume": 0.6,
+          "pitch": 1.4,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.tech": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/click",
+          "volume": 1.0,
+          "pitch": 1.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.berserk": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/wolf/growl",
+          "volume": 0.9,
+          "pitch": 0.8,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.slash": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/break",
+          "volume": 0.7,
+          "pitch": 1.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.gunshot": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/explode",
+          "volume": 0.5,
+          "pitch": 2.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.rifle": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/explode",
+          "volume": 0.7,
+          "pitch": 1.8,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.rifle.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/click",
+          "volume": 0.6,
+          "pitch": 1.6
+        }
+      ]
+    },
+    "umdh.eat": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/burp",
+          "volume": 0.9,
+          "pitch": 1.2,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.pym": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/pop",
+          "volume": 1.0,
+          "pitch": 1.8,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.swarm": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/bee/loop",
+          "volume": 0.8,
+          "pitch": 1.2,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.sting": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/bow",
+          "volume": 0.6,
+          "pitch": 2.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.symbiote": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/slime/attack",
+          "volume": 0.9,
+          "pitch": 0.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.bite": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/wolf/bark",
+          "volume": 0.8,
+          "pitch": 0.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.stealth": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/fizz",
+          "volume": 0.7,
+          "pitch": 1.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.smoke": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/fizz",
+          "volume": 0.9,
+          "pitch": 1.2,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.wrap": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/glass",
+          "volume": 0.5,
+          "pitch": 1.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.grapple": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/bow",
+          "volume": 0.8,
+          "pitch": 1.3,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.hellfire": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "fire/ignite",
+          "volume": 1.0,
+          "pitch": 0.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.hellfire.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/ghast/fireball",
+          "volume": 0.6,
+          "pitch": 1.2
+        }
+      ]
+    },
+    "umdh.penance": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/wither/spawn",
+          "volume": 0.5,
+          "pitch": 1.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.engine": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/ghast/fireball",
+          "volume": 0.5,
+          "pitch": 0.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.radar": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/click",
+          "volume": 0.8,
+          "pitch": 2.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.magnet": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/anvil_land",
+          "volume": 0.5,
+          "pitch": 2.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.heat_vision": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/blaze/shoot",
+          "volume": 1.0,
+          "pitch": 1.2,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.heat_vision.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "fire/ignite",
+          "volume": 0.6,
+          "pitch": 1.4
+        }
+      ]
+    },
+    "umdh.freeze_breath": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/glass",
+          "volume": 0.6,
+          "pitch": 2.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.freeze_breath.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/blaze/breathe",
+          "volume": 0.7,
+          "pitch": 1.8
+        }
+      ]
+    },
+    "umdh.sonic_clap": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/explode",
+          "volume": 0.9,
+          "pitch": 1.3,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.whoosh": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/enderdragon/flap",
+          "volume": 0.8,
+          "pitch": 1.3,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.batarang": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/bow",
+          "volume": 0.7,
+          "pitch": 1.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.explosion": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/explode",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.speed_dash": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/enderdragon/flap",
+          "volume": 0.6,
+          "pitch": 2.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.speed_punch": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/explode",
+          "volume": 0.5,
+          "pitch": 2.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.speed_run": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/enderdragon/flap",
+          "volume": 0.4,
+          "pitch": 2.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.time": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/endermen/portal",
+          "volume": 0.6,
+          "pitch": 0.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.tornado": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/enderdragon/flap",
+          "volume": 0.9,
+          "pitch": 0.9,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.lasso": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/bow",
+          "volume": 0.7,
+          "pitch": 1.1,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.construct": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/guardian/curse",
+          "volume": 0.8,
+          "pitch": 1.4,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.trident": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/bow",
+          "volume": 0.9,
+          "pitch": 0.9,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.wave": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/splash",
+          "volume": 1.0,
+          "pitch": 0.8,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.call_deep": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/guardian/curse",
+          "volume": 0.9,
+          "pitch": 0.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.sonic_cannon": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/guardian/attack_loop",
+          "volume": 0.9,
+          "pitch": 1.3,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.boom_tube": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/endermen/portal",
+          "volume": 1.0,
+          "pitch": 0.8,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.boom_tube.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/explode",
+          "volume": 0.6,
+          "pitch": 1.4
+        }
+      ]
+    },
+    "umdh.martian_vision": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/blaze/shoot",
+          "volume": 0.9,
+          "pitch": 0.9,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.psychic": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/evocation_illager/cast_spell",
+          "volume": 0.8,
+          "pitch": 0.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.shift": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/fizz",
+          "volume": 0.8,
+          "pitch": 0.9,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.wisdom": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/levelup",
+          "volume": 0.7,
+          "pitch": 1.5,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.bow": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/bow",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.escrima": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/click",
+          "volume": 0.9,
+          "pitch": 1.2,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.escrima.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/break",
+          "volume": 0.5,
+          "pitch": 1.9
+        }
+      ]
+    },
+    "umdh.dark_magic": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/wither/shoot",
+          "volume": 0.8,
+          "pitch": 1.2,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.starbolt": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/blaze/shoot",
+          "volume": 0.8,
+          "pitch": 1.5,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.beast_roar": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/wolf/growl",
+          "volume": 1.0,
+          "pitch": 0.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.beast_charge": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/wolf/bark",
+          "volume": 0.9,
+          "pitch": 0.8,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.wings": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/enderdragon/flap",
+          "volume": 0.7,
+          "pitch": 1.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.hyena": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/wolf/bark",
+          "volume": 0.9,
+          "pitch": 1.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.mallet": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/anvil_land",
+          "volume": 1.0,
+          "pitch": 1.1,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.buzzer": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/click",
+          "volume": 1.0,
+          "pitch": 2.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.laugh": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/villager/haggle",
+          "volume": 0.9,
+          "pitch": 1.9,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.acid": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/fizz",
+          "volume": 1.0,
+          "pitch": 0.9,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.omega_beam": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/wither/shoot",
+          "volume": 1.0,
+          "pitch": 0.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.omega_beam.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/enderdragon/growl",
+          "volume": 0.4,
+          "pitch": 1.4
+        }
+      ]
+    },
+    "umdh.krypton": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/guardian/curse",
+          "volume": 0.9,
+          "pitch": 1.1,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.cosmic": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/wither/spawn",
+          "volume": 0.6,
+          "pitch": 1.3,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.ultimate": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/levelup",
+          "volume": 1.0,
+          "pitch": 0.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.ultimate.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/explode",
+          "volume": 0.8,
+          "pitch": 0.9
+        }
+      ]
+    },
+    "umdh.ui.levelup": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/levelup",
+          "volume": 1.0,
+          "pitch": 1.2,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.ui.suit_on": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "armor/equip_iron",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.ui.suit_on.l2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/orb",
+          "volume": 0.6,
+          "pitch": 1.6
+        }
+      ]
+    },
+    "umdh.ui.suit_off": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "armor/equip_chain",
+          "volume": 1.0,
+          "pitch": 0.9,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.ui.no_energy": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/click",
+          "volume": 0.9,
+          "pitch": 0.6,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.ui.cooldown": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "random/click",
+          "volume": 0.7,
+          "pitch": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.event.alert": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/wither/spawn",
+          "volume": 0.7,
+          "pitch": 1.5,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.boss.spawn": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/enderdragon/growl",
+          "volume": 1.0,
+          "pitch": 0.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.boss.phase": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/wither/spawn",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "umdh.boss.death": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "mob/enderdragon/end",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    }
+  }
+}

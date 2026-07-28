@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:cosmic_forge"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "priority": 0,
+    "pattern": [
+      "OUO",
+      "UHU",
+      "OUO"
+    ],
+    "key": {
+      "O": {
+        "item": "minecraft:obsidian"
+      },
+      "U": {
+        "item": "umdh:upgrade_core"
+      },
+      "H": {
+        "item": "umdh:hero_forge"
+      }
+    },
+    "result": {
+      "item": "umdh:cosmic_forge",
+      "count": 1
+    }
+  }
+}

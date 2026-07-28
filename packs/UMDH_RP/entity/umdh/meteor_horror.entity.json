@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:meteor_horror",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/meteor_horror"
+      },
+      "geometry": {
+        "default": "geometry.umdh.beast"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "walk": "animation.umdh.beast.walk",
+        "controller": "controller.animation.umdh.beast"
+      },
+      "scripts": {
+        "animate": [
+          "walk"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#3a2a4a",
+        "overlay_color": "#1a1024"
+      }
+    }
+  }
+}

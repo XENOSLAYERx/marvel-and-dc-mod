@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:suit_carnage_helmet"
+    },
+    "tags": [
+      "cosmic_forge"
+    ],
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA"
+    ],
+    "key": {
+      "A": {
+        "item": "umdh:symbiote_sample"
+      },
+      "B": {
+        "item": "umdh:cosmic_shard"
+      }
+    },
+    "result": {
+      "item": "umdh:carnage_helmet",
+      "count": 1
+    }
+  }
+}

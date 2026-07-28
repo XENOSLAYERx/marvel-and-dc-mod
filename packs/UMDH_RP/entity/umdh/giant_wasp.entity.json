@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:giant_wasp",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/giant_wasp"
+      },
+      "geometry": {
+        "default": "geometry.umdh.bug"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "fly": "animation.umdh.bug.fly",
+        "controller": "controller.animation.umdh.bug"
+      },
+      "scripts": {
+        "animate": [
+          "fly"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#f0c419",
+        "overlay_color": "#1a1a2e"
+      }
+    }
+  }
+}

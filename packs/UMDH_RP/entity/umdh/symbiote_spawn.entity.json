@@ -1,0 +1,37 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:symbiote_spawn",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/symbiote_spawn"
+      },
+      "geometry": {
+        "default": "geometry.umdh.humanoid"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "walk": "animation.umdh.humanoid.walk",
+        "idle": "animation.umdh.humanoid.idle",
+        "look": "animation.umdh.humanoid.look",
+        "controller": "controller.animation.umdh.humanoid"
+      },
+      "scripts": {
+        "animate": [
+          "walk",
+          "idle",
+          "look"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#101010",
+        "overlay_color": "#f2f2f2"
+      }
+    }
+  }
+}

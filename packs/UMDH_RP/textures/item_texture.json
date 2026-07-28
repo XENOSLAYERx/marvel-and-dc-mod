@@ -1,0 +1,1494 @@
+{
+  "resource_pack_name": "ultimate_marvel_dc_heroes",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "umdh_iron_man_helmet": {
+      "textures": "textures/items/umdh/suits/iron_man_helmet"
+    },
+    "umdh_iron_man_chestplate": {
+      "textures": "textures/items/umdh/suits/iron_man_chestplate"
+    },
+    "umdh_iron_man_leggings": {
+      "textures": "textures/items/umdh/suits/iron_man_leggings"
+    },
+    "umdh_iron_man_boots": {
+      "textures": "textures/items/umdh/suits/iron_man_boots"
+    },
+    "umdh_skill_iron_man_1": {
+      "textures": "textures/items/umdh/skills/iron_man_1"
+    },
+    "umdh_skill_iron_man_2": {
+      "textures": "textures/items/umdh/skills/iron_man_2"
+    },
+    "umdh_skill_iron_man_3": {
+      "textures": "textures/items/umdh/skills/iron_man_3"
+    },
+    "umdh_skill_iron_man_4": {
+      "textures": "textures/items/umdh/skills/iron_man_4"
+    },
+    "umdh_skill_iron_man_5": {
+      "textures": "textures/items/umdh/skills/iron_man_5"
+    },
+    "umdh_skill_iron_man_6": {
+      "textures": "textures/items/umdh/skills/iron_man_6"
+    },
+    "umdh_spider_man_helmet": {
+      "textures": "textures/items/umdh/suits/spider_man_helmet"
+    },
+    "umdh_spider_man_chestplate": {
+      "textures": "textures/items/umdh/suits/spider_man_chestplate"
+    },
+    "umdh_spider_man_leggings": {
+      "textures": "textures/items/umdh/suits/spider_man_leggings"
+    },
+    "umdh_spider_man_boots": {
+      "textures": "textures/items/umdh/suits/spider_man_boots"
+    },
+    "umdh_skill_spider_man_1": {
+      "textures": "textures/items/umdh/skills/spider_man_1"
+    },
+    "umdh_skill_spider_man_2": {
+      "textures": "textures/items/umdh/skills/spider_man_2"
+    },
+    "umdh_skill_spider_man_3": {
+      "textures": "textures/items/umdh/skills/spider_man_3"
+    },
+    "umdh_skill_spider_man_4": {
+      "textures": "textures/items/umdh/skills/spider_man_4"
+    },
+    "umdh_skill_spider_man_5": {
+      "textures": "textures/items/umdh/skills/spider_man_5"
+    },
+    "umdh_skill_spider_man_6": {
+      "textures": "textures/items/umdh/skills/spider_man_6"
+    },
+    "umdh_miles_morales_helmet": {
+      "textures": "textures/items/umdh/suits/miles_morales_helmet"
+    },
+    "umdh_miles_morales_chestplate": {
+      "textures": "textures/items/umdh/suits/miles_morales_chestplate"
+    },
+    "umdh_miles_morales_leggings": {
+      "textures": "textures/items/umdh/suits/miles_morales_leggings"
+    },
+    "umdh_miles_morales_boots": {
+      "textures": "textures/items/umdh/suits/miles_morales_boots"
+    },
+    "umdh_skill_miles_morales_1": {
+      "textures": "textures/items/umdh/skills/miles_morales_1"
+    },
+    "umdh_skill_miles_morales_2": {
+      "textures": "textures/items/umdh/skills/miles_morales_2"
+    },
+    "umdh_skill_miles_morales_3": {
+      "textures": "textures/items/umdh/skills/miles_morales_3"
+    },
+    "umdh_skill_miles_morales_4": {
+      "textures": "textures/items/umdh/skills/miles_morales_4"
+    },
+    "umdh_skill_miles_morales_5": {
+      "textures": "textures/items/umdh/skills/miles_morales_5"
+    },
+    "umdh_skill_miles_morales_6": {
+      "textures": "textures/items/umdh/skills/miles_morales_6"
+    },
+    "umdh_captain_america_helmet": {
+      "textures": "textures/items/umdh/suits/captain_america_helmet"
+    },
+    "umdh_captain_america_chestplate": {
+      "textures": "textures/items/umdh/suits/captain_america_chestplate"
+    },
+    "umdh_captain_america_leggings": {
+      "textures": "textures/items/umdh/suits/captain_america_leggings"
+    },
+    "umdh_captain_america_boots": {
+      "textures": "textures/items/umdh/suits/captain_america_boots"
+    },
+    "umdh_skill_captain_america_1": {
+      "textures": "textures/items/umdh/skills/captain_america_1"
+    },
+    "umdh_skill_captain_america_2": {
+      "textures": "textures/items/umdh/skills/captain_america_2"
+    },
+    "umdh_skill_captain_america_3": {
+      "textures": "textures/items/umdh/skills/captain_america_3"
+    },
+    "umdh_skill_captain_america_4": {
+      "textures": "textures/items/umdh/skills/captain_america_4"
+    },
+    "umdh_skill_captain_america_5": {
+      "textures": "textures/items/umdh/skills/captain_america_5"
+    },
+    "umdh_skill_captain_america_6": {
+      "textures": "textures/items/umdh/skills/captain_america_6"
+    },
+    "umdh_thor_helmet": {
+      "textures": "textures/items/umdh/suits/thor_helmet"
+    },
+    "umdh_thor_chestplate": {
+      "textures": "textures/items/umdh/suits/thor_chestplate"
+    },
+    "umdh_thor_leggings": {
+      "textures": "textures/items/umdh/suits/thor_leggings"
+    },
+    "umdh_thor_boots": {
+      "textures": "textures/items/umdh/suits/thor_boots"
+    },
+    "umdh_skill_thor_1": {
+      "textures": "textures/items/umdh/skills/thor_1"
+    },
+    "umdh_skill_thor_2": {
+      "textures": "textures/items/umdh/skills/thor_2"
+    },
+    "umdh_skill_thor_3": {
+      "textures": "textures/items/umdh/skills/thor_3"
+    },
+    "umdh_skill_thor_4": {
+      "textures": "textures/items/umdh/skills/thor_4"
+    },
+    "umdh_skill_thor_5": {
+      "textures": "textures/items/umdh/skills/thor_5"
+    },
+    "umdh_skill_thor_6": {
+      "textures": "textures/items/umdh/skills/thor_6"
+    },
+    "umdh_hulk_helmet": {
+      "textures": "textures/items/umdh/suits/hulk_helmet"
+    },
+    "umdh_hulk_chestplate": {
+      "textures": "textures/items/umdh/suits/hulk_chestplate"
+    },
+    "umdh_hulk_leggings": {
+      "textures": "textures/items/umdh/suits/hulk_leggings"
+    },
+    "umdh_hulk_boots": {
+      "textures": "textures/items/umdh/suits/hulk_boots"
+    },
+    "umdh_skill_hulk_1": {
+      "textures": "textures/items/umdh/skills/hulk_1"
+    },
+    "umdh_skill_hulk_2": {
+      "textures": "textures/items/umdh/skills/hulk_2"
+    },
+    "umdh_skill_hulk_3": {
+      "textures": "textures/items/umdh/skills/hulk_3"
+    },
+    "umdh_skill_hulk_4": {
+      "textures": "textures/items/umdh/skills/hulk_4"
+    },
+    "umdh_skill_hulk_5": {
+      "textures": "textures/items/umdh/skills/hulk_5"
+    },
+    "umdh_skill_hulk_6": {
+      "textures": "textures/items/umdh/skills/hulk_6"
+    },
+    "umdh_doctor_strange_helmet": {
+      "textures": "textures/items/umdh/suits/doctor_strange_helmet"
+    },
+    "umdh_doctor_strange_chestplate": {
+      "textures": "textures/items/umdh/suits/doctor_strange_chestplate"
+    },
+    "umdh_doctor_strange_leggings": {
+      "textures": "textures/items/umdh/suits/doctor_strange_leggings"
+    },
+    "umdh_doctor_strange_boots": {
+      "textures": "textures/items/umdh/suits/doctor_strange_boots"
+    },
+    "umdh_skill_doctor_strange_1": {
+      "textures": "textures/items/umdh/skills/doctor_strange_1"
+    },
+    "umdh_skill_doctor_strange_2": {
+      "textures": "textures/items/umdh/skills/doctor_strange_2"
+    },
+    "umdh_skill_doctor_strange_3": {
+      "textures": "textures/items/umdh/skills/doctor_strange_3"
+    },
+    "umdh_skill_doctor_strange_4": {
+      "textures": "textures/items/umdh/skills/doctor_strange_4"
+    },
+    "umdh_skill_doctor_strange_5": {
+      "textures": "textures/items/umdh/skills/doctor_strange_5"
+    },
+    "umdh_skill_doctor_strange_6": {
+      "textures": "textures/items/umdh/skills/doctor_strange_6"
+    },
+    "umdh_scarlet_witch_helmet": {
+      "textures": "textures/items/umdh/suits/scarlet_witch_helmet"
+    },
+    "umdh_scarlet_witch_chestplate": {
+      "textures": "textures/items/umdh/suits/scarlet_witch_chestplate"
+    },
+    "umdh_scarlet_witch_leggings": {
+      "textures": "textures/items/umdh/suits/scarlet_witch_leggings"
+    },
+    "umdh_scarlet_witch_boots": {
+      "textures": "textures/items/umdh/suits/scarlet_witch_boots"
+    },
+    "umdh_skill_scarlet_witch_1": {
+      "textures": "textures/items/umdh/skills/scarlet_witch_1"
+    },
+    "umdh_skill_scarlet_witch_2": {
+      "textures": "textures/items/umdh/skills/scarlet_witch_2"
+    },
+    "umdh_skill_scarlet_witch_3": {
+      "textures": "textures/items/umdh/skills/scarlet_witch_3"
+    },
+    "umdh_skill_scarlet_witch_4": {
+      "textures": "textures/items/umdh/skills/scarlet_witch_4"
+    },
+    "umdh_skill_scarlet_witch_5": {
+      "textures": "textures/items/umdh/skills/scarlet_witch_5"
+    },
+    "umdh_skill_scarlet_witch_6": {
+      "textures": "textures/items/umdh/skills/scarlet_witch_6"
+    },
+    "umdh_black_panther_helmet": {
+      "textures": "textures/items/umdh/suits/black_panther_helmet"
+    },
+    "umdh_black_panther_chestplate": {
+      "textures": "textures/items/umdh/suits/black_panther_chestplate"
+    },
+    "umdh_black_panther_leggings": {
+      "textures": "textures/items/umdh/suits/black_panther_leggings"
+    },
+    "umdh_black_panther_boots": {
+      "textures": "textures/items/umdh/suits/black_panther_boots"
+    },
+    "umdh_skill_black_panther_1": {
+      "textures": "textures/items/umdh/skills/black_panther_1"
+    },
+    "umdh_skill_black_panther_2": {
+      "textures": "textures/items/umdh/skills/black_panther_2"
+    },
+    "umdh_skill_black_panther_3": {
+      "textures": "textures/items/umdh/skills/black_panther_3"
+    },
+    "umdh_skill_black_panther_4": {
+      "textures": "textures/items/umdh/skills/black_panther_4"
+    },
+    "umdh_skill_black_panther_5": {
+      "textures": "textures/items/umdh/skills/black_panther_5"
+    },
+    "umdh_skill_black_panther_6": {
+      "textures": "textures/items/umdh/skills/black_panther_6"
+    },
+    "umdh_wolverine_helmet": {
+      "textures": "textures/items/umdh/suits/wolverine_helmet"
+    },
+    "umdh_wolverine_chestplate": {
+      "textures": "textures/items/umdh/suits/wolverine_chestplate"
+    },
+    "umdh_wolverine_leggings": {
+      "textures": "textures/items/umdh/suits/wolverine_leggings"
+    },
+    "umdh_wolverine_boots": {
+      "textures": "textures/items/umdh/suits/wolverine_boots"
+    },
+    "umdh_skill_wolverine_1": {
+      "textures": "textures/items/umdh/skills/wolverine_1"
+    },
+    "umdh_skill_wolverine_2": {
+      "textures": "textures/items/umdh/skills/wolverine_2"
+    },
+    "umdh_skill_wolverine_3": {
+      "textures": "textures/items/umdh/skills/wolverine_3"
+    },
+    "umdh_skill_wolverine_4": {
+      "textures": "textures/items/umdh/skills/wolverine_4"
+    },
+    "umdh_skill_wolverine_5": {
+      "textures": "textures/items/umdh/skills/wolverine_5"
+    },
+    "umdh_skill_wolverine_6": {
+      "textures": "textures/items/umdh/skills/wolverine_6"
+    },
+    "umdh_deadpool_helmet": {
+      "textures": "textures/items/umdh/suits/deadpool_helmet"
+    },
+    "umdh_deadpool_chestplate": {
+      "textures": "textures/items/umdh/suits/deadpool_chestplate"
+    },
+    "umdh_deadpool_leggings": {
+      "textures": "textures/items/umdh/suits/deadpool_leggings"
+    },
+    "umdh_deadpool_boots": {
+      "textures": "textures/items/umdh/suits/deadpool_boots"
+    },
+    "umdh_skill_deadpool_1": {
+      "textures": "textures/items/umdh/skills/deadpool_1"
+    },
+    "umdh_skill_deadpool_2": {
+      "textures": "textures/items/umdh/skills/deadpool_2"
+    },
+    "umdh_skill_deadpool_3": {
+      "textures": "textures/items/umdh/skills/deadpool_3"
+    },
+    "umdh_skill_deadpool_4": {
+      "textures": "textures/items/umdh/skills/deadpool_4"
+    },
+    "umdh_skill_deadpool_5": {
+      "textures": "textures/items/umdh/skills/deadpool_5"
+    },
+    "umdh_skill_deadpool_6": {
+      "textures": "textures/items/umdh/skills/deadpool_6"
+    },
+    "umdh_ant_man_helmet": {
+      "textures": "textures/items/umdh/suits/ant_man_helmet"
+    },
+    "umdh_ant_man_chestplate": {
+      "textures": "textures/items/umdh/suits/ant_man_chestplate"
+    },
+    "umdh_ant_man_leggings": {
+      "textures": "textures/items/umdh/suits/ant_man_leggings"
+    },
+    "umdh_ant_man_boots": {
+      "textures": "textures/items/umdh/suits/ant_man_boots"
+    },
+    "umdh_skill_ant_man_1": {
+      "textures": "textures/items/umdh/skills/ant_man_1"
+    },
+    "umdh_skill_ant_man_2": {
+      "textures": "textures/items/umdh/skills/ant_man_2"
+    },
+    "umdh_skill_ant_man_3": {
+      "textures": "textures/items/umdh/skills/ant_man_3"
+    },
+    "umdh_skill_ant_man_4": {
+      "textures": "textures/items/umdh/skills/ant_man_4"
+    },
+    "umdh_skill_ant_man_5": {
+      "textures": "textures/items/umdh/skills/ant_man_5"
+    },
+    "umdh_skill_ant_man_6": {
+      "textures": "textures/items/umdh/skills/ant_man_6"
+    },
+    "umdh_wasp_helmet": {
+      "textures": "textures/items/umdh/suits/wasp_helmet"
+    },
+    "umdh_wasp_chestplate": {
+      "textures": "textures/items/umdh/suits/wasp_chestplate"
+    },
+    "umdh_wasp_leggings": {
+      "textures": "textures/items/umdh/suits/wasp_leggings"
+    },
+    "umdh_wasp_boots": {
+      "textures": "textures/items/umdh/suits/wasp_boots"
+    },
+    "umdh_skill_wasp_1": {
+      "textures": "textures/items/umdh/skills/wasp_1"
+    },
+    "umdh_skill_wasp_2": {
+      "textures": "textures/items/umdh/skills/wasp_2"
+    },
+    "umdh_skill_wasp_3": {
+      "textures": "textures/items/umdh/skills/wasp_3"
+    },
+    "umdh_skill_wasp_4": {
+      "textures": "textures/items/umdh/skills/wasp_4"
+    },
+    "umdh_skill_wasp_5": {
+      "textures": "textures/items/umdh/skills/wasp_5"
+    },
+    "umdh_skill_wasp_6": {
+      "textures": "textures/items/umdh/skills/wasp_6"
+    },
+    "umdh_venom_helmet": {
+      "textures": "textures/items/umdh/suits/venom_helmet"
+    },
+    "umdh_venom_chestplate": {
+      "textures": "textures/items/umdh/suits/venom_chestplate"
+    },
+    "umdh_venom_leggings": {
+      "textures": "textures/items/umdh/suits/venom_leggings"
+    },
+    "umdh_venom_boots": {
+      "textures": "textures/items/umdh/suits/venom_boots"
+    },
+    "umdh_skill_venom_1": {
+      "textures": "textures/items/umdh/skills/venom_1"
+    },
+    "umdh_skill_venom_2": {
+      "textures": "textures/items/umdh/skills/venom_2"
+    },
+    "umdh_skill_venom_3": {
+      "textures": "textures/items/umdh/skills/venom_3"
+    },
+    "umdh_skill_venom_4": {
+      "textures": "textures/items/umdh/skills/venom_4"
+    },
+    "umdh_skill_venom_5": {
+      "textures": "textures/items/umdh/skills/venom_5"
+    },
+    "umdh_skill_venom_6": {
+      "textures": "textures/items/umdh/skills/venom_6"
+    },
+    "umdh_carnage_helmet": {
+      "textures": "textures/items/umdh/suits/carnage_helmet"
+    },
+    "umdh_carnage_chestplate": {
+      "textures": "textures/items/umdh/suits/carnage_chestplate"
+    },
+    "umdh_carnage_leggings": {
+      "textures": "textures/items/umdh/suits/carnage_leggings"
+    },
+    "umdh_carnage_boots": {
+      "textures": "textures/items/umdh/suits/carnage_boots"
+    },
+    "umdh_skill_carnage_1": {
+      "textures": "textures/items/umdh/skills/carnage_1"
+    },
+    "umdh_skill_carnage_2": {
+      "textures": "textures/items/umdh/skills/carnage_2"
+    },
+    "umdh_skill_carnage_3": {
+      "textures": "textures/items/umdh/skills/carnage_3"
+    },
+    "umdh_skill_carnage_4": {
+      "textures": "textures/items/umdh/skills/carnage_4"
+    },
+    "umdh_skill_carnage_5": {
+      "textures": "textures/items/umdh/skills/carnage_5"
+    },
+    "umdh_skill_carnage_6": {
+      "textures": "textures/items/umdh/skills/carnage_6"
+    },
+    "umdh_loki_helmet": {
+      "textures": "textures/items/umdh/suits/loki_helmet"
+    },
+    "umdh_loki_chestplate": {
+      "textures": "textures/items/umdh/suits/loki_chestplate"
+    },
+    "umdh_loki_leggings": {
+      "textures": "textures/items/umdh/suits/loki_leggings"
+    },
+    "umdh_loki_boots": {
+      "textures": "textures/items/umdh/suits/loki_boots"
+    },
+    "umdh_skill_loki_1": {
+      "textures": "textures/items/umdh/skills/loki_1"
+    },
+    "umdh_skill_loki_2": {
+      "textures": "textures/items/umdh/skills/loki_2"
+    },
+    "umdh_skill_loki_3": {
+      "textures": "textures/items/umdh/skills/loki_3"
+    },
+    "umdh_skill_loki_4": {
+      "textures": "textures/items/umdh/skills/loki_4"
+    },
+    "umdh_skill_loki_5": {
+      "textures": "textures/items/umdh/skills/loki_5"
+    },
+    "umdh_skill_loki_6": {
+      "textures": "textures/items/umdh/skills/loki_6"
+    },
+    "umdh_moon_knight_helmet": {
+      "textures": "textures/items/umdh/suits/moon_knight_helmet"
+    },
+    "umdh_moon_knight_chestplate": {
+      "textures": "textures/items/umdh/suits/moon_knight_chestplate"
+    },
+    "umdh_moon_knight_leggings": {
+      "textures": "textures/items/umdh/suits/moon_knight_leggings"
+    },
+    "umdh_moon_knight_boots": {
+      "textures": "textures/items/umdh/suits/moon_knight_boots"
+    },
+    "umdh_skill_moon_knight_1": {
+      "textures": "textures/items/umdh/skills/moon_knight_1"
+    },
+    "umdh_skill_moon_knight_2": {
+      "textures": "textures/items/umdh/skills/moon_knight_2"
+    },
+    "umdh_skill_moon_knight_3": {
+      "textures": "textures/items/umdh/skills/moon_knight_3"
+    },
+    "umdh_skill_moon_knight_4": {
+      "textures": "textures/items/umdh/skills/moon_knight_4"
+    },
+    "umdh_skill_moon_knight_5": {
+      "textures": "textures/items/umdh/skills/moon_knight_5"
+    },
+    "umdh_skill_moon_knight_6": {
+      "textures": "textures/items/umdh/skills/moon_knight_6"
+    },
+    "umdh_ghost_rider_helmet": {
+      "textures": "textures/items/umdh/suits/ghost_rider_helmet"
+    },
+    "umdh_ghost_rider_chestplate": {
+      "textures": "textures/items/umdh/suits/ghost_rider_chestplate"
+    },
+    "umdh_ghost_rider_leggings": {
+      "textures": "textures/items/umdh/suits/ghost_rider_leggings"
+    },
+    "umdh_ghost_rider_boots": {
+      "textures": "textures/items/umdh/suits/ghost_rider_boots"
+    },
+    "umdh_skill_ghost_rider_1": {
+      "textures": "textures/items/umdh/skills/ghost_rider_1"
+    },
+    "umdh_skill_ghost_rider_2": {
+      "textures": "textures/items/umdh/skills/ghost_rider_2"
+    },
+    "umdh_skill_ghost_rider_3": {
+      "textures": "textures/items/umdh/skills/ghost_rider_3"
+    },
+    "umdh_skill_ghost_rider_4": {
+      "textures": "textures/items/umdh/skills/ghost_rider_4"
+    },
+    "umdh_skill_ghost_rider_5": {
+      "textures": "textures/items/umdh/skills/ghost_rider_5"
+    },
+    "umdh_skill_ghost_rider_6": {
+      "textures": "textures/items/umdh/skills/ghost_rider_6"
+    },
+    "umdh_daredevil_helmet": {
+      "textures": "textures/items/umdh/suits/daredevil_helmet"
+    },
+    "umdh_daredevil_chestplate": {
+      "textures": "textures/items/umdh/suits/daredevil_chestplate"
+    },
+    "umdh_daredevil_leggings": {
+      "textures": "textures/items/umdh/suits/daredevil_leggings"
+    },
+    "umdh_daredevil_boots": {
+      "textures": "textures/items/umdh/suits/daredevil_boots"
+    },
+    "umdh_skill_daredevil_1": {
+      "textures": "textures/items/umdh/skills/daredevil_1"
+    },
+    "umdh_skill_daredevil_2": {
+      "textures": "textures/items/umdh/skills/daredevil_2"
+    },
+    "umdh_skill_daredevil_3": {
+      "textures": "textures/items/umdh/skills/daredevil_3"
+    },
+    "umdh_skill_daredevil_4": {
+      "textures": "textures/items/umdh/skills/daredevil_4"
+    },
+    "umdh_skill_daredevil_5": {
+      "textures": "textures/items/umdh/skills/daredevil_5"
+    },
+    "umdh_skill_daredevil_6": {
+      "textures": "textures/items/umdh/skills/daredevil_6"
+    },
+    "umdh_magneto_helmet": {
+      "textures": "textures/items/umdh/suits/magneto_helmet"
+    },
+    "umdh_magneto_chestplate": {
+      "textures": "textures/items/umdh/suits/magneto_chestplate"
+    },
+    "umdh_magneto_leggings": {
+      "textures": "textures/items/umdh/suits/magneto_leggings"
+    },
+    "umdh_magneto_boots": {
+      "textures": "textures/items/umdh/suits/magneto_boots"
+    },
+    "umdh_skill_magneto_1": {
+      "textures": "textures/items/umdh/skills/magneto_1"
+    },
+    "umdh_skill_magneto_2": {
+      "textures": "textures/items/umdh/skills/magneto_2"
+    },
+    "umdh_skill_magneto_3": {
+      "textures": "textures/items/umdh/skills/magneto_3"
+    },
+    "umdh_skill_magneto_4": {
+      "textures": "textures/items/umdh/skills/magneto_4"
+    },
+    "umdh_skill_magneto_5": {
+      "textures": "textures/items/umdh/skills/magneto_5"
+    },
+    "umdh_skill_magneto_6": {
+      "textures": "textures/items/umdh/skills/magneto_6"
+    },
+    "umdh_superman_helmet": {
+      "textures": "textures/items/umdh/suits/superman_helmet"
+    },
+    "umdh_superman_chestplate": {
+      "textures": "textures/items/umdh/suits/superman_chestplate"
+    },
+    "umdh_superman_leggings": {
+      "textures": "textures/items/umdh/suits/superman_leggings"
+    },
+    "umdh_superman_boots": {
+      "textures": "textures/items/umdh/suits/superman_boots"
+    },
+    "umdh_skill_superman_1": {
+      "textures": "textures/items/umdh/skills/superman_1"
+    },
+    "umdh_skill_superman_2": {
+      "textures": "textures/items/umdh/skills/superman_2"
+    },
+    "umdh_skill_superman_3": {
+      "textures": "textures/items/umdh/skills/superman_3"
+    },
+    "umdh_skill_superman_4": {
+      "textures": "textures/items/umdh/skills/superman_4"
+    },
+    "umdh_skill_superman_5": {
+      "textures": "textures/items/umdh/skills/superman_5"
+    },
+    "umdh_skill_superman_6": {
+      "textures": "textures/items/umdh/skills/superman_6"
+    },
+    "umdh_batman_helmet": {
+      "textures": "textures/items/umdh/suits/batman_helmet"
+    },
+    "umdh_batman_chestplate": {
+      "textures": "textures/items/umdh/suits/batman_chestplate"
+    },
+    "umdh_batman_leggings": {
+      "textures": "textures/items/umdh/suits/batman_leggings"
+    },
+    "umdh_batman_boots": {
+      "textures": "textures/items/umdh/suits/batman_boots"
+    },
+    "umdh_skill_batman_1": {
+      "textures": "textures/items/umdh/skills/batman_1"
+    },
+    "umdh_skill_batman_2": {
+      "textures": "textures/items/umdh/skills/batman_2"
+    },
+    "umdh_skill_batman_3": {
+      "textures": "textures/items/umdh/skills/batman_3"
+    },
+    "umdh_skill_batman_4": {
+      "textures": "textures/items/umdh/skills/batman_4"
+    },
+    "umdh_skill_batman_5": {
+      "textures": "textures/items/umdh/skills/batman_5"
+    },
+    "umdh_skill_batman_6": {
+      "textures": "textures/items/umdh/skills/batman_6"
+    },
+    "umdh_flash_helmet": {
+      "textures": "textures/items/umdh/suits/flash_helmet"
+    },
+    "umdh_flash_chestplate": {
+      "textures": "textures/items/umdh/suits/flash_chestplate"
+    },
+    "umdh_flash_leggings": {
+      "textures": "textures/items/umdh/suits/flash_leggings"
+    },
+    "umdh_flash_boots": {
+      "textures": "textures/items/umdh/suits/flash_boots"
+    },
+    "umdh_skill_flash_1": {
+      "textures": "textures/items/umdh/skills/flash_1"
+    },
+    "umdh_skill_flash_2": {
+      "textures": "textures/items/umdh/skills/flash_2"
+    },
+    "umdh_skill_flash_3": {
+      "textures": "textures/items/umdh/skills/flash_3"
+    },
+    "umdh_skill_flash_4": {
+      "textures": "textures/items/umdh/skills/flash_4"
+    },
+    "umdh_skill_flash_5": {
+      "textures": "textures/items/umdh/skills/flash_5"
+    },
+    "umdh_skill_flash_6": {
+      "textures": "textures/items/umdh/skills/flash_6"
+    },
+    "umdh_wonder_woman_helmet": {
+      "textures": "textures/items/umdh/suits/wonder_woman_helmet"
+    },
+    "umdh_wonder_woman_chestplate": {
+      "textures": "textures/items/umdh/suits/wonder_woman_chestplate"
+    },
+    "umdh_wonder_woman_leggings": {
+      "textures": "textures/items/umdh/suits/wonder_woman_leggings"
+    },
+    "umdh_wonder_woman_boots": {
+      "textures": "textures/items/umdh/suits/wonder_woman_boots"
+    },
+    "umdh_skill_wonder_woman_1": {
+      "textures": "textures/items/umdh/skills/wonder_woman_1"
+    },
+    "umdh_skill_wonder_woman_2": {
+      "textures": "textures/items/umdh/skills/wonder_woman_2"
+    },
+    "umdh_skill_wonder_woman_3": {
+      "textures": "textures/items/umdh/skills/wonder_woman_3"
+    },
+    "umdh_skill_wonder_woman_4": {
+      "textures": "textures/items/umdh/skills/wonder_woman_4"
+    },
+    "umdh_skill_wonder_woman_5": {
+      "textures": "textures/items/umdh/skills/wonder_woman_5"
+    },
+    "umdh_skill_wonder_woman_6": {
+      "textures": "textures/items/umdh/skills/wonder_woman_6"
+    },
+    "umdh_green_lantern_helmet": {
+      "textures": "textures/items/umdh/suits/green_lantern_helmet"
+    },
+    "umdh_green_lantern_chestplate": {
+      "textures": "textures/items/umdh/suits/green_lantern_chestplate"
+    },
+    "umdh_green_lantern_leggings": {
+      "textures": "textures/items/umdh/suits/green_lantern_leggings"
+    },
+    "umdh_green_lantern_boots": {
+      "textures": "textures/items/umdh/suits/green_lantern_boots"
+    },
+    "umdh_skill_green_lantern_1": {
+      "textures": "textures/items/umdh/skills/green_lantern_1"
+    },
+    "umdh_skill_green_lantern_2": {
+      "textures": "textures/items/umdh/skills/green_lantern_2"
+    },
+    "umdh_skill_green_lantern_3": {
+      "textures": "textures/items/umdh/skills/green_lantern_3"
+    },
+    "umdh_skill_green_lantern_4": {
+      "textures": "textures/items/umdh/skills/green_lantern_4"
+    },
+    "umdh_skill_green_lantern_5": {
+      "textures": "textures/items/umdh/skills/green_lantern_5"
+    },
+    "umdh_skill_green_lantern_6": {
+      "textures": "textures/items/umdh/skills/green_lantern_6"
+    },
+    "umdh_aquaman_helmet": {
+      "textures": "textures/items/umdh/suits/aquaman_helmet"
+    },
+    "umdh_aquaman_chestplate": {
+      "textures": "textures/items/umdh/suits/aquaman_chestplate"
+    },
+    "umdh_aquaman_leggings": {
+      "textures": "textures/items/umdh/suits/aquaman_leggings"
+    },
+    "umdh_aquaman_boots": {
+      "textures": "textures/items/umdh/suits/aquaman_boots"
+    },
+    "umdh_skill_aquaman_1": {
+      "textures": "textures/items/umdh/skills/aquaman_1"
+    },
+    "umdh_skill_aquaman_2": {
+      "textures": "textures/items/umdh/skills/aquaman_2"
+    },
+    "umdh_skill_aquaman_3": {
+      "textures": "textures/items/umdh/skills/aquaman_3"
+    },
+    "umdh_skill_aquaman_4": {
+      "textures": "textures/items/umdh/skills/aquaman_4"
+    },
+    "umdh_skill_aquaman_5": {
+      "textures": "textures/items/umdh/skills/aquaman_5"
+    },
+    "umdh_skill_aquaman_6": {
+      "textures": "textures/items/umdh/skills/aquaman_6"
+    },
+    "umdh_cyborg_helmet": {
+      "textures": "textures/items/umdh/suits/cyborg_helmet"
+    },
+    "umdh_cyborg_chestplate": {
+      "textures": "textures/items/umdh/suits/cyborg_chestplate"
+    },
+    "umdh_cyborg_leggings": {
+      "textures": "textures/items/umdh/suits/cyborg_leggings"
+    },
+    "umdh_cyborg_boots": {
+      "textures": "textures/items/umdh/suits/cyborg_boots"
+    },
+    "umdh_skill_cyborg_1": {
+      "textures": "textures/items/umdh/skills/cyborg_1"
+    },
+    "umdh_skill_cyborg_2": {
+      "textures": "textures/items/umdh/skills/cyborg_2"
+    },
+    "umdh_skill_cyborg_3": {
+      "textures": "textures/items/umdh/skills/cyborg_3"
+    },
+    "umdh_skill_cyborg_4": {
+      "textures": "textures/items/umdh/skills/cyborg_4"
+    },
+    "umdh_skill_cyborg_5": {
+      "textures": "textures/items/umdh/skills/cyborg_5"
+    },
+    "umdh_skill_cyborg_6": {
+      "textures": "textures/items/umdh/skills/cyborg_6"
+    },
+    "umdh_martian_manhunter_helmet": {
+      "textures": "textures/items/umdh/suits/martian_manhunter_helmet"
+    },
+    "umdh_martian_manhunter_chestplate": {
+      "textures": "textures/items/umdh/suits/martian_manhunter_chestplate"
+    },
+    "umdh_martian_manhunter_leggings": {
+      "textures": "textures/items/umdh/suits/martian_manhunter_leggings"
+    },
+    "umdh_martian_manhunter_boots": {
+      "textures": "textures/items/umdh/suits/martian_manhunter_boots"
+    },
+    "umdh_skill_martian_manhunter_1": {
+      "textures": "textures/items/umdh/skills/martian_manhunter_1"
+    },
+    "umdh_skill_martian_manhunter_2": {
+      "textures": "textures/items/umdh/skills/martian_manhunter_2"
+    },
+    "umdh_skill_martian_manhunter_3": {
+      "textures": "textures/items/umdh/skills/martian_manhunter_3"
+    },
+    "umdh_skill_martian_manhunter_4": {
+      "textures": "textures/items/umdh/skills/martian_manhunter_4"
+    },
+    "umdh_skill_martian_manhunter_5": {
+      "textures": "textures/items/umdh/skills/martian_manhunter_5"
+    },
+    "umdh_skill_martian_manhunter_6": {
+      "textures": "textures/items/umdh/skills/martian_manhunter_6"
+    },
+    "umdh_shazam_helmet": {
+      "textures": "textures/items/umdh/suits/shazam_helmet"
+    },
+    "umdh_shazam_chestplate": {
+      "textures": "textures/items/umdh/suits/shazam_chestplate"
+    },
+    "umdh_shazam_leggings": {
+      "textures": "textures/items/umdh/suits/shazam_leggings"
+    },
+    "umdh_shazam_boots": {
+      "textures": "textures/items/umdh/suits/shazam_boots"
+    },
+    "umdh_skill_shazam_1": {
+      "textures": "textures/items/umdh/skills/shazam_1"
+    },
+    "umdh_skill_shazam_2": {
+      "textures": "textures/items/umdh/skills/shazam_2"
+    },
+    "umdh_skill_shazam_3": {
+      "textures": "textures/items/umdh/skills/shazam_3"
+    },
+    "umdh_skill_shazam_4": {
+      "textures": "textures/items/umdh/skills/shazam_4"
+    },
+    "umdh_skill_shazam_5": {
+      "textures": "textures/items/umdh/skills/shazam_5"
+    },
+    "umdh_skill_shazam_6": {
+      "textures": "textures/items/umdh/skills/shazam_6"
+    },
+    "umdh_green_arrow_helmet": {
+      "textures": "textures/items/umdh/suits/green_arrow_helmet"
+    },
+    "umdh_green_arrow_chestplate": {
+      "textures": "textures/items/umdh/suits/green_arrow_chestplate"
+    },
+    "umdh_green_arrow_leggings": {
+      "textures": "textures/items/umdh/suits/green_arrow_leggings"
+    },
+    "umdh_green_arrow_boots": {
+      "textures": "textures/items/umdh/suits/green_arrow_boots"
+    },
+    "umdh_skill_green_arrow_1": {
+      "textures": "textures/items/umdh/skills/green_arrow_1"
+    },
+    "umdh_skill_green_arrow_2": {
+      "textures": "textures/items/umdh/skills/green_arrow_2"
+    },
+    "umdh_skill_green_arrow_3": {
+      "textures": "textures/items/umdh/skills/green_arrow_3"
+    },
+    "umdh_skill_green_arrow_4": {
+      "textures": "textures/items/umdh/skills/green_arrow_4"
+    },
+    "umdh_skill_green_arrow_5": {
+      "textures": "textures/items/umdh/skills/green_arrow_5"
+    },
+    "umdh_skill_green_arrow_6": {
+      "textures": "textures/items/umdh/skills/green_arrow_6"
+    },
+    "umdh_nightwing_helmet": {
+      "textures": "textures/items/umdh/suits/nightwing_helmet"
+    },
+    "umdh_nightwing_chestplate": {
+      "textures": "textures/items/umdh/suits/nightwing_chestplate"
+    },
+    "umdh_nightwing_leggings": {
+      "textures": "textures/items/umdh/suits/nightwing_leggings"
+    },
+    "umdh_nightwing_boots": {
+      "textures": "textures/items/umdh/suits/nightwing_boots"
+    },
+    "umdh_skill_nightwing_1": {
+      "textures": "textures/items/umdh/skills/nightwing_1"
+    },
+    "umdh_skill_nightwing_2": {
+      "textures": "textures/items/umdh/skills/nightwing_2"
+    },
+    "umdh_skill_nightwing_3": {
+      "textures": "textures/items/umdh/skills/nightwing_3"
+    },
+    "umdh_skill_nightwing_4": {
+      "textures": "textures/items/umdh/skills/nightwing_4"
+    },
+    "umdh_skill_nightwing_5": {
+      "textures": "textures/items/umdh/skills/nightwing_5"
+    },
+    "umdh_skill_nightwing_6": {
+      "textures": "textures/items/umdh/skills/nightwing_6"
+    },
+    "umdh_red_hood_helmet": {
+      "textures": "textures/items/umdh/suits/red_hood_helmet"
+    },
+    "umdh_red_hood_chestplate": {
+      "textures": "textures/items/umdh/suits/red_hood_chestplate"
+    },
+    "umdh_red_hood_leggings": {
+      "textures": "textures/items/umdh/suits/red_hood_leggings"
+    },
+    "umdh_red_hood_boots": {
+      "textures": "textures/items/umdh/suits/red_hood_boots"
+    },
+    "umdh_skill_red_hood_1": {
+      "textures": "textures/items/umdh/skills/red_hood_1"
+    },
+    "umdh_skill_red_hood_2": {
+      "textures": "textures/items/umdh/skills/red_hood_2"
+    },
+    "umdh_skill_red_hood_3": {
+      "textures": "textures/items/umdh/skills/red_hood_3"
+    },
+    "umdh_skill_red_hood_4": {
+      "textures": "textures/items/umdh/skills/red_hood_4"
+    },
+    "umdh_skill_red_hood_5": {
+      "textures": "textures/items/umdh/skills/red_hood_5"
+    },
+    "umdh_skill_red_hood_6": {
+      "textures": "textures/items/umdh/skills/red_hood_6"
+    },
+    "umdh_raven_helmet": {
+      "textures": "textures/items/umdh/suits/raven_helmet"
+    },
+    "umdh_raven_chestplate": {
+      "textures": "textures/items/umdh/suits/raven_chestplate"
+    },
+    "umdh_raven_leggings": {
+      "textures": "textures/items/umdh/suits/raven_leggings"
+    },
+    "umdh_raven_boots": {
+      "textures": "textures/items/umdh/suits/raven_boots"
+    },
+    "umdh_skill_raven_1": {
+      "textures": "textures/items/umdh/skills/raven_1"
+    },
+    "umdh_skill_raven_2": {
+      "textures": "textures/items/umdh/skills/raven_2"
+    },
+    "umdh_skill_raven_3": {
+      "textures": "textures/items/umdh/skills/raven_3"
+    },
+    "umdh_skill_raven_4": {
+      "textures": "textures/items/umdh/skills/raven_4"
+    },
+    "umdh_skill_raven_5": {
+      "textures": "textures/items/umdh/skills/raven_5"
+    },
+    "umdh_skill_raven_6": {
+      "textures": "textures/items/umdh/skills/raven_6"
+    },
+    "umdh_starfire_helmet": {
+      "textures": "textures/items/umdh/suits/starfire_helmet"
+    },
+    "umdh_starfire_chestplate": {
+      "textures": "textures/items/umdh/suits/starfire_chestplate"
+    },
+    "umdh_starfire_leggings": {
+      "textures": "textures/items/umdh/suits/starfire_leggings"
+    },
+    "umdh_starfire_boots": {
+      "textures": "textures/items/umdh/suits/starfire_boots"
+    },
+    "umdh_skill_starfire_1": {
+      "textures": "textures/items/umdh/skills/starfire_1"
+    },
+    "umdh_skill_starfire_2": {
+      "textures": "textures/items/umdh/skills/starfire_2"
+    },
+    "umdh_skill_starfire_3": {
+      "textures": "textures/items/umdh/skills/starfire_3"
+    },
+    "umdh_skill_starfire_4": {
+      "textures": "textures/items/umdh/skills/starfire_4"
+    },
+    "umdh_skill_starfire_5": {
+      "textures": "textures/items/umdh/skills/starfire_5"
+    },
+    "umdh_skill_starfire_6": {
+      "textures": "textures/items/umdh/skills/starfire_6"
+    },
+    "umdh_beast_boy_helmet": {
+      "textures": "textures/items/umdh/suits/beast_boy_helmet"
+    },
+    "umdh_beast_boy_chestplate": {
+      "textures": "textures/items/umdh/suits/beast_boy_chestplate"
+    },
+    "umdh_beast_boy_leggings": {
+      "textures": "textures/items/umdh/suits/beast_boy_leggings"
+    },
+    "umdh_beast_boy_boots": {
+      "textures": "textures/items/umdh/suits/beast_boy_boots"
+    },
+    "umdh_skill_beast_boy_1": {
+      "textures": "textures/items/umdh/skills/beast_boy_1"
+    },
+    "umdh_skill_beast_boy_2": {
+      "textures": "textures/items/umdh/skills/beast_boy_2"
+    },
+    "umdh_skill_beast_boy_3": {
+      "textures": "textures/items/umdh/skills/beast_boy_3"
+    },
+    "umdh_skill_beast_boy_4": {
+      "textures": "textures/items/umdh/skills/beast_boy_4"
+    },
+    "umdh_skill_beast_boy_5": {
+      "textures": "textures/items/umdh/skills/beast_boy_5"
+    },
+    "umdh_skill_beast_boy_6": {
+      "textures": "textures/items/umdh/skills/beast_boy_6"
+    },
+    "umdh_deathstroke_helmet": {
+      "textures": "textures/items/umdh/suits/deathstroke_helmet"
+    },
+    "umdh_deathstroke_chestplate": {
+      "textures": "textures/items/umdh/suits/deathstroke_chestplate"
+    },
+    "umdh_deathstroke_leggings": {
+      "textures": "textures/items/umdh/suits/deathstroke_leggings"
+    },
+    "umdh_deathstroke_boots": {
+      "textures": "textures/items/umdh/suits/deathstroke_boots"
+    },
+    "umdh_skill_deathstroke_1": {
+      "textures": "textures/items/umdh/skills/deathstroke_1"
+    },
+    "umdh_skill_deathstroke_2": {
+      "textures": "textures/items/umdh/skills/deathstroke_2"
+    },
+    "umdh_skill_deathstroke_3": {
+      "textures": "textures/items/umdh/skills/deathstroke_3"
+    },
+    "umdh_skill_deathstroke_4": {
+      "textures": "textures/items/umdh/skills/deathstroke_4"
+    },
+    "umdh_skill_deathstroke_5": {
+      "textures": "textures/items/umdh/skills/deathstroke_5"
+    },
+    "umdh_skill_deathstroke_6": {
+      "textures": "textures/items/umdh/skills/deathstroke_6"
+    },
+    "umdh_reverse_flash_helmet": {
+      "textures": "textures/items/umdh/suits/reverse_flash_helmet"
+    },
+    "umdh_reverse_flash_chestplate": {
+      "textures": "textures/items/umdh/suits/reverse_flash_chestplate"
+    },
+    "umdh_reverse_flash_leggings": {
+      "textures": "textures/items/umdh/suits/reverse_flash_leggings"
+    },
+    "umdh_reverse_flash_boots": {
+      "textures": "textures/items/umdh/suits/reverse_flash_boots"
+    },
+    "umdh_skill_reverse_flash_1": {
+      "textures": "textures/items/umdh/skills/reverse_flash_1"
+    },
+    "umdh_skill_reverse_flash_2": {
+      "textures": "textures/items/umdh/skills/reverse_flash_2"
+    },
+    "umdh_skill_reverse_flash_3": {
+      "textures": "textures/items/umdh/skills/reverse_flash_3"
+    },
+    "umdh_skill_reverse_flash_4": {
+      "textures": "textures/items/umdh/skills/reverse_flash_4"
+    },
+    "umdh_skill_reverse_flash_5": {
+      "textures": "textures/items/umdh/skills/reverse_flash_5"
+    },
+    "umdh_skill_reverse_flash_6": {
+      "textures": "textures/items/umdh/skills/reverse_flash_6"
+    },
+    "umdh_joker_helmet": {
+      "textures": "textures/items/umdh/suits/joker_helmet"
+    },
+    "umdh_joker_chestplate": {
+      "textures": "textures/items/umdh/suits/joker_chestplate"
+    },
+    "umdh_joker_leggings": {
+      "textures": "textures/items/umdh/suits/joker_leggings"
+    },
+    "umdh_joker_boots": {
+      "textures": "textures/items/umdh/suits/joker_boots"
+    },
+    "umdh_skill_joker_1": {
+      "textures": "textures/items/umdh/skills/joker_1"
+    },
+    "umdh_skill_joker_2": {
+      "textures": "textures/items/umdh/skills/joker_2"
+    },
+    "umdh_skill_joker_3": {
+      "textures": "textures/items/umdh/skills/joker_3"
+    },
+    "umdh_skill_joker_4": {
+      "textures": "textures/items/umdh/skills/joker_4"
+    },
+    "umdh_skill_joker_5": {
+      "textures": "textures/items/umdh/skills/joker_5"
+    },
+    "umdh_skill_joker_6": {
+      "textures": "textures/items/umdh/skills/joker_6"
+    },
+    "umdh_harley_quinn_helmet": {
+      "textures": "textures/items/umdh/suits/harley_quinn_helmet"
+    },
+    "umdh_harley_quinn_chestplate": {
+      "textures": "textures/items/umdh/suits/harley_quinn_chestplate"
+    },
+    "umdh_harley_quinn_leggings": {
+      "textures": "textures/items/umdh/suits/harley_quinn_leggings"
+    },
+    "umdh_harley_quinn_boots": {
+      "textures": "textures/items/umdh/suits/harley_quinn_boots"
+    },
+    "umdh_skill_harley_quinn_1": {
+      "textures": "textures/items/umdh/skills/harley_quinn_1"
+    },
+    "umdh_skill_harley_quinn_2": {
+      "textures": "textures/items/umdh/skills/harley_quinn_2"
+    },
+    "umdh_skill_harley_quinn_3": {
+      "textures": "textures/items/umdh/skills/harley_quinn_3"
+    },
+    "umdh_skill_harley_quinn_4": {
+      "textures": "textures/items/umdh/skills/harley_quinn_4"
+    },
+    "umdh_skill_harley_quinn_5": {
+      "textures": "textures/items/umdh/skills/harley_quinn_5"
+    },
+    "umdh_skill_harley_quinn_6": {
+      "textures": "textures/items/umdh/skills/harley_quinn_6"
+    },
+    "umdh_darkseid_helmet": {
+      "textures": "textures/items/umdh/suits/darkseid_helmet"
+    },
+    "umdh_darkseid_chestplate": {
+      "textures": "textures/items/umdh/suits/darkseid_chestplate"
+    },
+    "umdh_darkseid_leggings": {
+      "textures": "textures/items/umdh/suits/darkseid_leggings"
+    },
+    "umdh_darkseid_boots": {
+      "textures": "textures/items/umdh/suits/darkseid_boots"
+    },
+    "umdh_skill_darkseid_1": {
+      "textures": "textures/items/umdh/skills/darkseid_1"
+    },
+    "umdh_skill_darkseid_2": {
+      "textures": "textures/items/umdh/skills/darkseid_2"
+    },
+    "umdh_skill_darkseid_3": {
+      "textures": "textures/items/umdh/skills/darkseid_3"
+    },
+    "umdh_skill_darkseid_4": {
+      "textures": "textures/items/umdh/skills/darkseid_4"
+    },
+    "umdh_skill_darkseid_5": {
+      "textures": "textures/items/umdh/skills/darkseid_5"
+    },
+    "umdh_skill_darkseid_6": {
+      "textures": "textures/items/umdh/skills/darkseid_6"
+    },
+    "umdh_hero_token": {
+      "textures": "textures/items/umdh/materials/hero_token"
+    },
+    "umdh_villain_token": {
+      "textures": "textures/items/umdh/materials/villain_token"
+    },
+    "umdh_suit_fragment": {
+      "textures": "textures/items/umdh/materials/suit_fragment"
+    },
+    "umdh_upgrade_core": {
+      "textures": "textures/items/umdh/materials/upgrade_core"
+    },
+    "umdh_vibranium_ingot": {
+      "textures": "textures/items/umdh/materials/vibranium_ingot"
+    },
+    "umdh_adamantium_ingot": {
+      "textures": "textures/items/umdh/materials/adamantium_ingot"
+    },
+    "umdh_uru_ingot": {
+      "textures": "textures/items/umdh/materials/uru_ingot"
+    },
+    "umdh_kryptonite_crystal": {
+      "textures": "textures/items/umdh/materials/kryptonite_crystal"
+    },
+    "umdh_nth_metal": {
+      "textures": "textures/items/umdh/materials/nth_metal"
+    },
+    "umdh_promethium": {
+      "textures": "textures/items/umdh/materials/promethium"
+    },
+    "umdh_dwarf_star_alloy": {
+      "textures": "textures/items/umdh/materials/dwarf_star_alloy"
+    },
+    "umdh_cosmic_shard": {
+      "textures": "textures/items/umdh/materials/cosmic_shard"
+    },
+    "umdh_tesseract_shard": {
+      "textures": "textures/items/umdh/materials/tesseract_shard"
+    },
+    "umdh_mother_box_core": {
+      "textures": "textures/items/umdh/materials/mother_box_core"
+    },
+    "umdh_speed_force_shard": {
+      "textures": "textures/items/umdh/materials/speed_force_shard"
+    },
+    "umdh_chaos_shard": {
+      "textures": "textures/items/umdh/materials/chaos_shard"
+    },
+    "umdh_symbiote_sample": {
+      "textures": "textures/items/umdh/materials/symbiote_sample"
+    },
+    "umdh_arc_reactor": {
+      "textures": "textures/items/umdh/materials/arc_reactor"
+    },
+    "umdh_bat_alloy": {
+      "textures": "textures/items/umdh/materials/bat_alloy"
+    },
+    "umdh_amazonium": {
+      "textures": "textures/items/umdh/materials/amazonium"
+    },
+    "umdh_atlantean_pearl": {
+      "textures": "textures/items/umdh/materials/atlantean_pearl"
+    },
+    "umdh_apokoliptian_ore": {
+      "textures": "textures/items/umdh/materials/apokoliptian_ore"
+    },
+    "umdh_alien_alloy": {
+      "textures": "textures/items/umdh/materials/alien_alloy"
+    },
+    "umdh_infinity_fragment": {
+      "textures": "textures/items/umdh/materials/infinity_fragment"
+    },
+    "umdh_anti_life_shard": {
+      "textures": "textures/items/umdh/materials/anti_life_shard"
+    },
+    "umdh_vibranium_raw": {
+      "textures": "textures/items/umdh/materials/vibranium_raw"
+    },
+    "umdh_uru_raw": {
+      "textures": "textures/items/umdh/materials/uru_raw"
+    },
+    "umdh_adamantium_raw": {
+      "textures": "textures/items/umdh/materials/adamantium_raw"
+    },
+    "umdh_promethium_raw": {
+      "textures": "textures/items/umdh/materials/promethium_raw"
+    },
+    "umdh_nth_metal_raw": {
+      "textures": "textures/items/umdh/materials/nth_metal_raw"
+    },
+    "umdh_sanctuary_beacon": {
+      "textures": "textures/items/umdh/catalysts/sanctuary_beacon"
+    },
+    "umdh_ultron_core": {
+      "textures": "textures/items/umdh/catalysts/ultron_core"
+    },
+    "umdh_tesseract_key": {
+      "textures": "textures/items/umdh/catalysts/tesseract_key"
+    },
+    "umdh_eternal_flame": {
+      "textures": "textures/items/umdh/catalysts/eternal_flame"
+    },
+    "umdh_time_core": {
+      "textures": "textures/items/umdh/catalysts/time_core"
+    },
+    "umdh_mother_box": {
+      "textures": "textures/items/umdh/catalysts/mother_box"
+    },
+    "umdh_doomsday_cocoon": {
+      "textures": "textures/items/umdh/catalysts/doomsday_cocoon"
+    },
+    "umdh_brainiac_node": {
+      "textures": "textures/items/umdh/catalysts/brainiac_node"
+    },
+    "umdh_war_helm": {
+      "textures": "textures/items/umdh/catalysts/war_helm"
+    },
+    "umdh_tachyon_device": {
+      "textures": "textures/items/umdh/catalysts/tachyon_device"
+    },
+    "umdh_mjolnir": {
+      "textures": "textures/items/umdh/weapons/mjolnir"
+    },
+    "umdh_stormbreaker": {
+      "textures": "textures/items/umdh/weapons/stormbreaker"
+    },
+    "umdh_cap_shield": {
+      "textures": "textures/items/umdh/weapons/cap_shield"
+    },
+    "umdh_wolverine_claws": {
+      "textures": "textures/items/umdh/weapons/wolverine_claws"
+    },
+    "umdh_iron_gauntlet": {
+      "textures": "textures/items/umdh/weapons/iron_gauntlet"
+    },
+    "umdh_eye_of_agamotto": {
+      "textures": "textures/items/umdh/weapons/eye_of_agamotto"
+    },
+    "umdh_cloak_relic": {
+      "textures": "textures/items/umdh/weapons/cloak_relic"
+    },
+    "umdh_strange_relic_staff": {
+      "textures": "textures/items/umdh/weapons/strange_relic_staff"
+    },
+    "umdh_web_shooter": {
+      "textures": "textures/items/umdh/weapons/web_shooter"
+    },
+    "umdh_symbiote_blade": {
+      "textures": "textures/items/umdh/weapons/symbiote_blade"
+    },
+    "umdh_hellfire_chain": {
+      "textures": "textures/items/umdh/weapons/hellfire_chain"
+    },
+    "umdh_sais": {
+      "textures": "textures/items/umdh/weapons/sais"
+    },
+    "umdh_batarang_item": {
+      "textures": "textures/items/umdh/weapons/batarang_item"
+    },
+    "umdh_grapple_gun": {
+      "textures": "textures/items/umdh/weapons/grapple_gun"
+    },
+    "umdh_lasso_of_truth": {
+      "textures": "textures/items/umdh/weapons/lasso_of_truth"
+    },
+    "umdh_lantern_ring": {
+      "textures": "textures/items/umdh/weapons/lantern_ring"
+    },
+    "umdh_atlan_trident_weapon": {
+      "textures": "textures/items/umdh/weapons/atlan_trident_weapon"
+    },
+    "umdh_deathstroke_sword": {
+      "textures": "textures/items/umdh/weapons/deathstroke_sword"
+    },
+    "umdh_deathstroke_rifle": {
+      "textures": "textures/items/umdh/weapons/deathstroke_rifle"
+    },
+    "umdh_escrima_sticks": {
+      "textures": "textures/items/umdh/weapons/escrima_sticks"
+    },
+    "umdh_green_arrow_bow": {
+      "textures": "textures/items/umdh/weapons/green_arrow_bow"
+    },
+    "umdh_harley_mallet": {
+      "textures": "textures/items/umdh/weapons/harley_mallet"
+    },
+    "umdh_joker_crowbar": {
+      "textures": "textures/items/umdh/weapons/joker_crowbar"
+    },
+    "umdh_kryptonite_spear": {
+      "textures": "textures/items/umdh/weapons/kryptonite_spear"
+    },
+    "umdh_nth_metal_mace": {
+      "textures": "textures/items/umdh/weapons/nth_metal_mace"
+    },
+    "umdh_cosmic_staff": {
+      "textures": "textures/items/umdh/weapons/cosmic_staff"
+    },
+    "umdh_hero_codex": {
+      "textures": "textures/items/umdh/hero_codex"
+    },
+    "umdh_micro_missile": {
+      "textures": "textures/items/umdh/projectiles/micro_missile"
+    },
+    "umdh_web_bolt": {
+      "textures": "textures/items/umdh/projectiles/web_bolt"
+    },
+    "umdh_shield_disc": {
+      "textures": "textures/items/umdh/projectiles/shield_disc"
+    },
+    "umdh_mjolnir_thrown": {
+      "textures": "textures/items/umdh/projectiles/mjolnir_thrown"
+    },
+    "umdh_boulder": {
+      "textures": "textures/items/umdh/projectiles/boulder"
+    },
+    "umdh_magic_bolt": {
+      "textures": "textures/items/umdh/projectiles/magic_bolt"
+    },
+    "umdh_frag_grenade": {
+      "textures": "textures/items/umdh/projectiles/frag_grenade"
+    },
+    "umdh_bullet": {
+      "textures": "textures/items/umdh/projectiles/bullet"
+    },
+    "umdh_pym_disc": {
+      "textures": "textures/items/umdh/projectiles/pym_disc"
+    },
+    "umdh_sting_bolt": {
+      "textures": "textures/items/umdh/projectiles/sting_bolt"
+    },
+    "umdh_carnage_spike": {
+      "textures": "textures/items/umdh/projectiles/carnage_spike"
+    },
+    "umdh_asgard_dagger": {
+      "textures": "textures/items/umdh/projectiles/asgard_dagger"
+    },
+    "umdh_crescent_dart": {
+      "textures": "textures/items/umdh/projectiles/crescent_dart"
+    },
+    "umdh_metal_shard": {
+      "textures": "textures/items/umdh/projectiles/metal_shard"
+    },
+    "umdh_batarang": {
+      "textures": "textures/items/umdh/projectiles/batarang"
+    },
+    "umdh_wing_ding": {
+      "textures": "textures/items/umdh/projectiles/wing_ding"
+    },
+    "umdh_trick_arrow": {
+      "textures": "textures/items/umdh/projectiles/trick_arrow"
+    },
+    "umdh_explosive_arrow": {
+      "textures": "textures/items/umdh/projectiles/explosive_arrow"
+    },
+    "umdh_net_arrow": {
+      "textures": "textures/items/umdh/projectiles/net_arrow"
+    },
+    "umdh_ice_arrow": {
+      "textures": "textures/items/umdh/projectiles/ice_arrow"
+    },
+    "umdh_construct_fist": {
+      "textures": "textures/items/umdh/projectiles/construct_fist"
+    },
+    "umdh_atlan_trident": {
+      "textures": "textures/items/umdh/projectiles/atlan_trident"
+    },
+    "umdh_soul_bolt": {
+      "textures": "textures/items/umdh/projectiles/soul_bolt"
+    },
+    "umdh_starbolt": {
+      "textures": "textures/items/umdh/projectiles/starbolt"
+    },
+    "umdh_rifle_round": {
+      "textures": "textures/items/umdh/projectiles/rifle_round"
+    },
+    "umdh_joker_bomb": {
+      "textures": "textures/items/umdh/projectiles/joker_bomb"
+    },
+    "umdh_pop_round": {
+      "textures": "textures/items/umdh/projectiles/pop_round"
+    },
+    "umdh_billy_club": {
+      "textures": "textures/items/umdh/projectiles/billy_club"
+    },
+    "umdh_plasma_bolt": {
+      "textures": "textures/items/umdh/projectiles/plasma_bolt"
+    }
+  }
+}

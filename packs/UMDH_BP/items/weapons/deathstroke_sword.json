@@ -1,0 +1,55 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "umdh:deathstroke_sword",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.sword"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "\u00a7dPromethium Sword"
+      },
+      "minecraft:icon": {
+        "texture": "umdh_deathstroke_sword"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:damage": 13,
+      "minecraft:durability": {
+        "max_durability": 2000
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:enchantable": {
+        "value": 18,
+        "slot": "sword"
+      },
+      "minecraft:use_modifiers": {
+        "use_duration": 0.0,
+        "movement_modifier": 1.0
+      },
+      "minecraft:cooldown": {
+        "category": "umdh_weapon",
+        "duration": 2.25
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "umdh:upgrade_core"
+            ],
+            "repair_amount": 666
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": [
+          "umdh:weapon",
+          "minecraft:is_sword"
+        ]
+      },
+      "minecraft:glint": true
+    }
+  }
+}

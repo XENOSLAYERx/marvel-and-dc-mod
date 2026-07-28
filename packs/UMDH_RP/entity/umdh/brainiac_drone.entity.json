@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:brainiac_drone",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/brainiac_drone"
+      },
+      "geometry": {
+        "default": "geometry.umdh.drone"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "hover": "animation.umdh.drone.hover",
+        "controller": "controller.animation.umdh.drone"
+      },
+      "scripts": {
+        "animate": [
+          "hover"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#12a150",
+        "overlay_color": "#0a3a20"
+      }
+    }
+  }
+}

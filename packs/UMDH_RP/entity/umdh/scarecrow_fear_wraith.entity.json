@@ -1,0 +1,35 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:scarecrow_fear_wraith",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/scarecrow_fear_wraith"
+      },
+      "geometry": {
+        "default": "geometry.umdh.wraith"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "float": "animation.umdh.wraith.float",
+        "look": "animation.umdh.humanoid.look",
+        "controller": "controller.animation.umdh.wraith"
+      },
+      "scripts": {
+        "animate": [
+          "float",
+          "look"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#6a5a2a",
+        "overlay_color": "#3a3a1a"
+      }
+    }
+  }
+}

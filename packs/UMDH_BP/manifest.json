@@ -1,0 +1,68 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Ultimate Marvel & DC Heroes",
+    "description": "40 playable heroes and villains, 58 mobs, 10 bosses, 14 natural structures and a full progression system. Built for Bedrock mobile.",
+    "uuid": "3a43af02-73f0-57f1-be00-c71d0afd0e16",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      80
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "da1cc0c0-071b-5d97-a034-2af88e25ee4d",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "3895e233-4de3-5349-816f-0212bfa94b51",
+      "entry": "scripts/main.js",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "2b1f674b-fc3a-5370-9867-248d60068ace",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Ultimate Marvel & DC Heroes"
+    ],
+    "generated_with": {
+      "umdh_build": [
+        "1.0.0"
+      ]
+    }
+  }
+}
