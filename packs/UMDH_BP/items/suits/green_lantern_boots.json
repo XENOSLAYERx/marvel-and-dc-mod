@@ -1,0 +1,50 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "umdh:green_lantern_boots",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.boots"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "\u00a7dGreen Lantern Boots"
+      },
+      "minecraft:icon": {
+        "texture": "umdh_green_lantern_boots"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": {
+        "slot": "slot.armor.feet",
+        "protection": 4
+      },
+      "minecraft:durability": {
+        "max_durability": 1460
+      },
+      "minecraft:enchantable": {
+        "value": 20,
+        "slot": "armor_feet"
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "umdh:suit_fragment"
+            ],
+            "repair_amount": 365
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": [
+          "umdh:hero_armor",
+          "umdh:suit_green_lantern"
+        ]
+      },
+      "minecraft:hand_equipped": false,
+      "minecraft:glint": true
+    }
+  }
+}

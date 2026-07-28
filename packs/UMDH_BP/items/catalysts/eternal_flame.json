@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "umdh:eternal_flame",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "\u00a76Eternal Flame"
+      },
+      "minecraft:icon": {
+        "texture": "umdh_eternal_flame"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:tags": {
+        "tags": [
+          "umdh:material"
+        ]
+      },
+      "minecraft:glint": true
+    }
+  }
+}

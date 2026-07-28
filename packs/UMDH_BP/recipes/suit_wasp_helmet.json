@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:suit_wasp_helmet"
+    },
+    "tags": [
+      "hero_forge"
+    ],
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA"
+    ],
+    "key": {
+      "A": {
+        "item": "umdh:alien_alloy"
+      },
+      "B": {
+        "item": "umdh:upgrade_core"
+      }
+    },
+    "result": {
+      "item": "umdh:wasp_helmet",
+      "count": 1
+    }
+  }
+}

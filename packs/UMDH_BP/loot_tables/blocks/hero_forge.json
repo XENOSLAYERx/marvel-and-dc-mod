@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "umdh:hero_forge",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

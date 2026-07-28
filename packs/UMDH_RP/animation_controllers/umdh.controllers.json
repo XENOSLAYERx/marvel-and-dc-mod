@@ -1,0 +1,81 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.umdh.humanoid": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "look",
+            "idle",
+            "walk"
+          ]
+        }
+      }
+    },
+    "controller.animation.umdh.winged": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "look",
+            "idle",
+            "walk",
+            "flap"
+          ]
+        }
+      }
+    },
+    "controller.animation.umdh.drone": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "hover"
+          ]
+        }
+      }
+    },
+    "controller.animation.umdh.bug": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "fly"
+          ]
+        }
+      }
+    },
+    "controller.animation.umdh.beast": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "walk"
+          ]
+        }
+      }
+    },
+    "controller.animation.umdh.wraith": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "float",
+            "look"
+          ]
+        }
+      }
+    },
+    "controller.animation.umdh.projectile": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "spin"
+          ]
+        }
+      }
+    }
+  }
+}

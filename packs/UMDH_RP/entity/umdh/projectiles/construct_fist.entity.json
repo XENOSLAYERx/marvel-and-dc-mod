@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:construct_fist",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/projectiles/construct_fist"
+      },
+      "geometry": {
+        "default": "geometry.umdh.projectile"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "spin": "animation.umdh.projectile.spin",
+        "controller": "controller.animation.umdh.projectile"
+      },
+      "scripts": {
+        "animate": [
+          "controller"
+        ]
+      }
+    }
+  }
+}

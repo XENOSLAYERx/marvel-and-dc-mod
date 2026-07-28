@@ -1,0 +1,53 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "umdh:construct_fist",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {},
+    "events": {},
+    "components": {
+      "minecraft:projectile": {
+        "on_hit": {
+          "impact_damage": {
+            "damage": 4,
+            "knockback": true,
+            "destroy_on_hit": true,
+            "semi_random_diff_damage": false
+          },
+          "remove_on_hit": {}
+        },
+        "hit_sound": "bow.hit",
+        "power": 2.0,
+        "gravity": 0.0,
+        "uncertainty_base": 0,
+        "uncertainty_multiplier": 0,
+        "anchor": 1,
+        "should_bounce": false,
+        "offset": [
+          0,
+          -0.1,
+          0
+        ],
+        "reflect_on_hurt": false
+      },
+      "minecraft:physics": {
+        "has_gravity": false
+      },
+      "minecraft:collision_box": {
+        "width": 0.28,
+        "height": 0.28
+      },
+      "minecraft:conditional_bandwidth_optimization": {},
+      "minecraft:type_family": {
+        "family": [
+          "umdh_projectile",
+          "construct_fist"
+        ]
+      }
+    }
+  }
+}

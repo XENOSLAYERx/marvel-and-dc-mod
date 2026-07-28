@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:catalyst_tesseract_key"
+    },
+    "tags": [
+      "cosmic_forge"
+    ],
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "BCB",
+      "ABA"
+    ],
+    "key": {
+      "A": {
+        "item": "umdh:tesseract_shard"
+      },
+      "B": {
+        "item": "umdh:uru_ingot"
+      },
+      "C": {
+        "item": "umdh:villain_token"
+      }
+    },
+    "result": {
+      "item": "umdh:tesseract_key",
+      "count": 1
+    }
+  }
+}

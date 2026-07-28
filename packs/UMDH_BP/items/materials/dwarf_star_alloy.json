@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "umdh:dwarf_star_alloy",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "\u00a76Dwarf Star Alloy"
+      },
+      "minecraft:icon": {
+        "texture": "umdh_dwarf_star_alloy"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:tags": {
+        "tags": [
+          "umdh:material"
+        ]
+      },
+      "minecraft:glint": true
+    }
+  }
+}

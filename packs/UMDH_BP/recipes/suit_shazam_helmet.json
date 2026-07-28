@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:suit_shazam_helmet"
+    },
+    "tags": [
+      "cosmic_forge"
+    ],
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA"
+    ],
+    "key": {
+      "A": {
+        "item": "umdh:adamantium_ingot"
+      },
+      "B": {
+        "item": "umdh:cosmic_shard"
+      }
+    },
+    "result": {
+      "item": "umdh:shazam_helmet",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:chitauri_leviathan_spawn",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/chitauri_leviathan_spawn"
+      },
+      "geometry": {
+        "default": "geometry.umdh.beast"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "walk": "animation.umdh.beast.walk",
+        "controller": "controller.animation.umdh.beast"
+      },
+      "scripts": {
+        "animate": [
+          "walk"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#3a4a5a",
+        "overlay_color": "#7a9ab0"
+      }
+    }
+  }
+}

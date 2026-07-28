@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:apokoliptian_hound",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/apokoliptian_hound"
+      },
+      "geometry": {
+        "default": "geometry.umdh.beast"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "walk": "animation.umdh.beast.walk",
+        "controller": "controller.animation.umdh.beast"
+      },
+      "scripts": {
+        "animate": [
+          "walk"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#3a1a10",
+        "overlay_color": "#f2a007"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "umdh:hero_token_from_villain"
+    },
+    "tags": [
+      "crafting_table",
+      "hero_forge"
+    ],
+    "ingredients": [
+      {
+        "item": "umdh:villain_token"
+      },
+      {
+        "item": "umdh:villain_token"
+      },
+      {
+        "item": "minecraft:gold_ingot"
+      }
+    ],
+    "result": {
+      "item": "umdh:hero_token",
+      "count": 1
+    }
+  }
+}

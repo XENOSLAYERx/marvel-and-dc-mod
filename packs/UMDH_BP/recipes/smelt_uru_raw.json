@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "umdh:smelt_uru_raw"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "umdh:uru_raw",
+    "output": "umdh:uru_ingot"
+  }
+}

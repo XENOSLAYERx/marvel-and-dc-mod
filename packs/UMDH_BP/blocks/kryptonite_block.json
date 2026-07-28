@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "umdh:kryptonite_block",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "umdh_kryptonite_block",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 24
+      },
+      "minecraft:map_color": "#6ef2a0",
+      "minecraft:light_dampening": 15,
+      "minecraft:loot": "loot_tables/blocks/kryptonite_block.json",
+      "minecraft:light_emission": 12
+    }
+  }
+}

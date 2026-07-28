@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:pack_kryptonite_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "priority": 0,
+    "pattern": [
+      "III",
+      "III",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "umdh:kryptonite_crystal"
+      }
+    },
+    "result": {
+      "item": "umdh:kryptonite_block",
+      "count": 1
+    }
+  }
+}

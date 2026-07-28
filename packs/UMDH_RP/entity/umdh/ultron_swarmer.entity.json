@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "umdh:ultron_swarmer",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/umdh/ultron_swarmer"
+      },
+      "geometry": {
+        "default": "geometry.umdh.drone"
+      },
+      "render_controllers": [
+        "controller.render.umdh_default"
+      ],
+      "animations": {
+        "hover": "animation.umdh.drone.hover",
+        "controller": "controller.animation.umdh.drone"
+      },
+      "scripts": {
+        "animate": [
+          "hover"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#6a737d",
+        "overlay_color": "#3a4452"
+      }
+    }
+  }
+}

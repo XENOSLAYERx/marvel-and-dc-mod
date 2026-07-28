@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:weapon_cap_shield"
+    },
+    "tags": [
+      "cosmic_forge"
+    ],
+    "priority": 0,
+    "pattern": [
+      " A ",
+      " A ",
+      " B "
+    ],
+    "key": {
+      "A": {
+        "item": "umdh:adamantium_ingot"
+      },
+      "B": {
+        "item": "umdh:upgrade_core"
+      }
+    },
+    "result": {
+      "item": "umdh:cap_shield",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "umdh:smelt_vibranium_raw"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "umdh:vibranium_raw",
+    "output": "umdh:vibranium_ingot"
+  }
+}

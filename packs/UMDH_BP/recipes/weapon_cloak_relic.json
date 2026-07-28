@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "umdh:weapon_cloak_relic"
+    },
+    "tags": [
+      "cosmic_forge"
+    ],
+    "priority": 0,
+    "pattern": [
+      " A ",
+      " A ",
+      " B "
+    ],
+    "key": {
+      "A": {
+        "item": "umdh:chaos_shard"
+      },
+      "B": {
+        "item": "umdh:upgrade_core"
+      }
+    },
+    "result": {
+      "item": "umdh:cloak_relic",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "resource_pack_name": "ultimate_marvel_dc_heroes",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "umdh_hero_forge": {
+      "textures": "textures/blocks/umdh/hero_forge"
+    },
+    "umdh_cosmic_forge": {
+      "textures": "textures/blocks/umdh/cosmic_forge"
+    },
+    "umdh_vibranium_block": {
+      "textures": "textures/blocks/umdh/vibranium_block"
+    },
+    "umdh_uru_block": {
+      "textures": "textures/blocks/umdh/uru_block"
+    },
+    "umdh_adamantium_block": {
+      "textures": "textures/blocks/umdh/adamantium_block"
+    },
+    "umdh_kryptonite_block": {
+      "textures": "textures/blocks/umdh/kryptonite_block"
+    },
+    "umdh_nth_metal_block": {
+      "textures": "textures/blocks/umdh/nth_metal_block"
+    },
+    "umdh_promethium_block": {
+      "textures": "textures/blocks/umdh/promethium_block"
+    },
+    "umdh_arc_reactor_block": {
+      "textures": "textures/blocks/umdh/arc_reactor_block"
+    },
+    "umdh_apokolips_stone": {
+      "textures": "textures/blocks/umdh/apokolips_stone"
+    },
+    "umdh_vibranium_ore": {
+      "textures": "textures/blocks/umdh/vibranium_ore"
+    },
+    "umdh_uru_ore": {
+      "textures": "textures/blocks/umdh/uru_ore"
+    },
+    "umdh_adamantium_ore": {
+      "textures": "textures/blocks/umdh/adamantium_ore"
+    },
+    "umdh_kryptonite_ore": {
+      "textures": "textures/blocks/umdh/kryptonite_ore"
+    },
+    "umdh_promethium_ore": {
+      "textures": "textures/blocks/umdh/promethium_ore"
+    },
+    "umdh_nth_metal_ore": {
+      "textures": "textures/blocks/umdh/nth_metal_ore"
+    }
+  }
+}
