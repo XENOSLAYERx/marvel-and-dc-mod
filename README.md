@@ -5,11 +5,37 @@ A complete Minecraft **Bedrock Edition** add-on: 40 playable heroes and villains
 ores, weapons, world events and a per-hero progression system — built for
 **Bedrock mobile first**, so every power works through touch controls.
 
-**Install:** `dist/UltimateMarvelDCHeroes.mcaddon` — open it on your device and
-Minecraft imports both packs. Enable the behaviour pack and resource pack on a
-world with **Beta APIs** switched on (Settings → Game → Experiments), then play.
+## Download
 
-Requires Minecraft Bedrock **1.21.80 or newer** (script API `@minecraft/server` 2.0.0).
+### ➜ [**Download UltimateMarvelDCHeroes.mcaddon**](https://github.com/XENOSLAYERx/marvel-and-dc-mod/raw/refs/heads/claude/marvel-dc-heroes-addon-d98znm/dist/UltimateMarvelDCHeroes.mcaddon) (1.5 MB)
+
+Both packs are inside that one file. Requires Minecraft Bedrock **1.21.80 or
+newer** (script API `@minecraft/server` 2.0.0).
+
+<sub>Direct file: [`dist/UltimateMarvelDCHeroes.mcaddon`](dist/UltimateMarvelDCHeroes.mcaddon) ·
+after this branch merges, the link on `main` is
+[here](https://github.com/XENOSLAYERx/marvel-and-dc-mod/raw/refs/heads/main/dist/UltimateMarvelDCHeroes.mcaddon).</sub>
+
+### Installing
+
+**Android / iOS** — tap the download link, then open the downloaded
+`.mcaddon` (Files → Downloads → tap it, or "Open with Minecraft"). Minecraft
+launches and imports both packs automatically.
+
+**Windows / console** — download the file and double-click it, or copy it to the
+device and open it with Minecraft.
+
+**Then, on the world you want to play:**
+
+1. Edit the world → **Behavior Packs** → activate *Ultimate Marvel & DC Heroes*.
+   The resource pack is pulled in automatically as a dependency.
+2. Scroll to **Experiments** and switch on **Beta APIs** — the script runtime
+   needs it, and powers will not work without it.
+3. Play. Craft a **Hero Codex** (8 paper + 1 book) for the in-game manual, and a
+   **Hero Forge** (8 iron + 1 crafting table) to start building suits.
+
+If a world was already open when you enabled the packs, leave and re-enter it so
+the scripts load.
 
 ---
 
