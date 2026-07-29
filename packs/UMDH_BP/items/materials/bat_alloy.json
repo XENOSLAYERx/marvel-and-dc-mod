@@ -1,5 +1,5 @@
 {
-  "format_version": "1.20.80",
+  "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
       "identifier": "umdh:bat_alloy",
@@ -12,9 +12,13 @@
         "value": "\u00a7bBat-Alloy Plate"
       },
       "minecraft:icon": {
-        "texture": "umdh_bat_alloy"
+        "textures": {
+          "default": "umdh_bat_alloy"
+        }
       },
-      "minecraft:max_stack_size": 64,
+      "minecraft:max_stack_size": {
+        "value": 64
+      },
       "minecraft:tags": {
         "tags": [
           "umdh:material"

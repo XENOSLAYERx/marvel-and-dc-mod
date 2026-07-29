@@ -26,7 +26,7 @@ from data.mobs import BOSSES  # noqa: E402
 from generators import bp, rp  # noqa: E402
 
 NAME = "Ultimate Marvel & DC Heroes"
-VERSION = [1, 0, 0]
+VERSION = [1, 0, 1]
 MIN_ENGINE = [1, 21, 80]
 SERVER_API = "2.0.0"
 UI_API = "2.0.0"

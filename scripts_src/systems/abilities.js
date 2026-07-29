@@ -102,6 +102,11 @@ function aimPoint(ctx, range) {
 function summonAlly(ctx, typeId, loc, durTicks) {
   const e = spawn(ctx.dim, typeId, loc);
   if (!e) return null;
+  // Villain-family mobs called in as allies (Joker's thugs, for one) keep the
+  // player in their target list unless they are flipped onto our side first.
+  // Every villain entity ships a `umdh:charm` event for exactly this; the call
+  // is a harmless no-op for mobs that are already allies.
+  safe(() => e.triggerEvent(`${NS}:charm`), "summonCharm");
   safe(() => e.setDynamicProperty(`${NS}:owner`, ctx.player.id), "owner");
   safe(() => e.addTag(`${NS}_summon`), "tag");
   if (durTicks > 0) {

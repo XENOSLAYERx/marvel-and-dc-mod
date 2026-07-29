@@ -1,5 +1,5 @@
 {
-  "format_version": "1.20.80",
+  "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
       "identifier": "umdh:doomsday_cocoon",
@@ -12,9 +12,13 @@
         "value": "\u00a76Doomsday Cocoon"
       },
       "minecraft:icon": {
-        "texture": "umdh_doomsday_cocoon"
+        "textures": {
+          "default": "umdh_doomsday_cocoon"
+        }
       },
-      "minecraft:max_stack_size": 1,
+      "minecraft:max_stack_size": {
+        "value": 1
+      },
       "minecraft:tags": {
         "tags": [
           "umdh:material"

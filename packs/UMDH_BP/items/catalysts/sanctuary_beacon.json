@@ -1,5 +1,5 @@
 {
-  "format_version": "1.20.80",
+  "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
       "identifier": "umdh:sanctuary_beacon",
@@ -12,9 +12,13 @@
         "value": "\u00a76Sanctuary Beacon"
       },
       "minecraft:icon": {
-        "texture": "umdh_sanctuary_beacon"
+        "textures": {
+          "default": "umdh_sanctuary_beacon"
+        }
       },
-      "minecraft:max_stack_size": 1,
+      "minecraft:max_stack_size": {
+        "value": 1
+      },
       "minecraft:tags": {
         "tags": [
           "umdh:material"

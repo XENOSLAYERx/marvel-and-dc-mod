@@ -1,11 +1,11 @@
 {
-  "format_version": "1.20.80",
+  "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
       "identifier": "umdh:superman_chestplate",
       "menu_category": {
         "category": "equipment",
-        "group": "itemGroup.name.chestplate"
+        "group": "minecraft:itemGroup.name.chestplate"
       }
     },
     "components": {
@@ -13,9 +13,13 @@
         "value": "\u00a76Superman Chestplate"
       },
       "minecraft:icon": {
-        "texture": "umdh_superman_chestplate"
+        "textures": {
+          "default": "umdh_superman_chestplate"
+        }
       },
-      "minecraft:max_stack_size": 1,
+      "minecraft:max_stack_size": {
+        "value": 1
+      },
       "minecraft:wearable": {
         "slot": "slot.armor.chest",
         "protection": 10

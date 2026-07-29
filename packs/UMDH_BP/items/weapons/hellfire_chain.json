@@ -1,11 +1,11 @@
 {
-  "format_version": "1.20.80",
+  "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
       "identifier": "umdh:hellfire_chain",
       "menu_category": {
         "category": "equipment",
-        "group": "itemGroup.name.sword"
+        "group": "minecraft:itemGroup.name.sword"
       }
     },
     "components": {
@@ -13,10 +13,16 @@
         "value": "\u00a7dHellfire Chain"
       },
       "minecraft:icon": {
-        "texture": "umdh_hellfire_chain"
+        "textures": {
+          "default": "umdh_hellfire_chain"
+        }
       },
-      "minecraft:max_stack_size": 1,
-      "minecraft:damage": 11,
+      "minecraft:max_stack_size": {
+        "value": 1
+      },
+      "minecraft:damage": {
+        "value": 11
+      },
       "minecraft:durability": {
         "max_durability": 2000
       },

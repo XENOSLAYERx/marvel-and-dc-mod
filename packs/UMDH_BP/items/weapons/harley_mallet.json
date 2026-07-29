@@ -1,11 +1,11 @@
 {
-  "format_version": "1.20.80",
+  "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
       "identifier": "umdh:harley_mallet",
       "menu_category": {
         "category": "equipment",
-        "group": "itemGroup.name.sword"
+        "group": "minecraft:itemGroup.name.sword"
       }
     },
     "components": {
@@ -13,10 +13,16 @@
         "value": "\u00a7dHarley's Mallet"
       },
       "minecraft:icon": {
-        "texture": "umdh_harley_mallet"
+        "textures": {
+          "default": "umdh_harley_mallet"
+        }
       },
-      "minecraft:max_stack_size": 1,
-      "minecraft:damage": 12,
+      "minecraft:max_stack_size": {
+        "value": 1
+      },
+      "minecraft:damage": {
+        "value": 12
+      },
       "minecraft:durability": {
         "max_durability": 1400
       },

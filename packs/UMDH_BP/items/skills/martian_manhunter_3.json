@@ -1,5 +1,5 @@
 {
-  "format_version": "1.20.80",
+  "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
       "identifier": "umdh:skill_martian_manhunter_3"
@@ -9,9 +9,13 @@
         "value": "\u00a76Mind Blast"
       },
       "minecraft:icon": {
-        "texture": "umdh_skill_martian_manhunter_3"
+        "textures": {
+          "default": "umdh_skill_martian_manhunter_3"
+        }
       },
-      "minecraft:max_stack_size": 1,
+      "minecraft:max_stack_size": {
+        "value": 1
+      },
       "minecraft:cooldown": {
         "category": "umdh_slot3",
         "duration": 10.0

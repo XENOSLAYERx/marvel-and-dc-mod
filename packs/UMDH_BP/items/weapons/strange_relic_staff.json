@@ -1,11 +1,11 @@
 {
-  "format_version": "1.20.80",
+  "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
       "identifier": "umdh:strange_relic_staff",
       "menu_category": {
         "category": "equipment",
-        "group": "itemGroup.name.sword"
+        "group": "minecraft:itemGroup.name.sword"
       }
     },
     "components": {
@@ -13,10 +13,16 @@
         "value": "\u00a76Staff of the Living Tribunal"
       },
       "minecraft:icon": {
-        "texture": "umdh_strange_relic_staff"
+        "textures": {
+          "default": "umdh_strange_relic_staff"
+        }
       },
-      "minecraft:max_stack_size": 1,
-      "minecraft:damage": 8,
+      "minecraft:max_stack_size": {
+        "value": 1
+      },
+      "minecraft:damage": {
+        "value": 8
+      },
       "minecraft:durability": {
         "max_durability": 1500
       },

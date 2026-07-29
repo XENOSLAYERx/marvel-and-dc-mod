@@ -12,7 +12,7 @@ from data.mobs import BOSSES, MOBS
 from data.structures import STRUCTURES
 
 NS = "umdh"
-ITEM_FMT = "1.20.80"
+ITEM_FMT = "1.21.40"
 BLOCK_FMT = "1.21.0"
 ENTITY_FMT = "1.21.0"
 RECIPE_FMT = "1.20.10"
@@ -29,6 +29,15 @@ PIECES = [
 # vanilla cooldown sweep renders on the hotbar for free (and per-player, which is
 # exactly what multiplayer needs).
 SLOT_COOLDOWN = {s: "%s_slot%d" % (NS, s) for s in range(1, 7)}
+
+
+def icon(key):
+    """minecraft:icon payload for ITEM_FMT (1.21.40+ spelling)."""
+    return {"textures": {"default": key}}
+
+
+def stack(n):
+    return {"value": n}
 
 
 def w(root, rel, obj):
@@ -53,8 +62,8 @@ def hero_armor_items(root, lang):
             durability = 420 + h["tier"] * 260
             comp = {
                 "minecraft:display_name": {"value": name},
-                "minecraft:icon": {"texture": "%s_%s_%s" % (NS, h["id"], piece)},
-                "minecraft:max_stack_size": 1,
+                "minecraft:icon": icon("%s_%s_%s" % (NS, h["id"], piece)),
+                "minecraft:max_stack_size": stack(1),
                 "minecraft:wearable": {"slot": slot,
                                        "protection": h["armor"][
                                            [p[0] for p in PIECES].index(piece)]},
@@ -75,7 +84,7 @@ def hero_armor_items(root, lang):
                     "description": {
                         "identifier": ident,
                         "menu_category": {"category": "equipment",
-                                          "group": "itemGroup.name.%s" % (
+                                          "group": "minecraft:itemGroup.name.%s" % (
                                               "helmet" if piece == "helmet" else
                                               "chestplate" if piece == "chestplate" else
                                               "leggings" if piece == "leggings" else
@@ -93,9 +102,8 @@ def skill_items(root, lang):
             label = "%s%s" % (TIER_COLORS[h["tier"]], ab["name"])
             comp = {
                 "minecraft:display_name": {"value": label},
-                "minecraft:icon": {"texture": "%s_skill_%s_%d" % (NS, h["id"],
-                                                                  ab["slot"])},
-                "minecraft:max_stack_size": 1,
+                "minecraft:icon": icon("%s_skill_%s_%d" % (NS, h["id"], ab["slot"])),
+                "minecraft:max_stack_size": stack(1),
                 "minecraft:cooldown": {"category": SLOT_COOLDOWN[ab["slot"]],
                                        "duration": max(0.05, ab["cd"] / 20.0)},
                 "minecraft:use_modifiers": {"use_duration": 0.0,
@@ -118,11 +126,11 @@ def skill_items(root, lang):
 
 
 def material_items(root, lang):
-    def emit(ident, name, texture, stack, glint, group="items"):
+    def emit(ident, name, texture, stack_size, glint, group="items"):
         comp = {
             "minecraft:display_name": {"value": name},
-            "minecraft:icon": {"texture": texture},
-            "minecraft:max_stack_size": stack,
+            "minecraft:icon": icon(texture),
+            "minecraft:max_stack_size": stack(stack_size),
             "minecraft:tags": {"tags": ["%s:material" % NS]},
         }
         if glint:
@@ -154,9 +162,9 @@ def weapon_items(root, lang):
         name = "§6" + wp["name"] if wp["tier"] >= 5 else "§d" + wp["name"]
         comp = {
             "minecraft:display_name": {"value": name},
-            "minecraft:icon": {"texture": "%s_%s" % (NS, wp["id"])},
-            "minecraft:max_stack_size": 1,
-            "minecraft:damage": wp["dmg"],
+            "minecraft:icon": icon("%s_%s" % (NS, wp["id"])),
+            "minecraft:max_stack_size": stack(1),
+            "minecraft:damage": {"value": wp["dmg"]},
             "minecraft:durability": {"max_durability": wp["durability"]},
             "minecraft:hand_equipped": True,
             "minecraft:enchantable": {"value": 10 + wp["tier"] * 2, "slot": "sword"},
@@ -175,7 +183,7 @@ def weapon_items(root, lang):
             "minecraft:item": {
                 "description": {"identifier": ident,
                                 "menu_category": {"category": "equipment",
-                                                  "group": "itemGroup.name.sword"}},
+                                                  "group": "minecraft:itemGroup.name.sword"}},
                 "components": comp,
             }})
         lang["item.%s.name" % ident] = name
@@ -190,8 +198,8 @@ def utility_items(root, lang):
                             "menu_category": {"category": "items"}},
             "components": {
                 "minecraft:display_name": {"value": "§eHero Codex"},
-                "minecraft:icon": {"texture": "%s_hero_codex" % NS},
-                "minecraft:max_stack_size": 1,
+                "minecraft:icon": icon("%s_hero_codex" % NS),
+                "minecraft:max_stack_size": stack(1),
                 "minecraft:use_modifiers": {"use_duration": 0.0,
                                             "movement_modifier": 1.0},
                 "minecraft:tags": {"tags": ["%s:utility" % NS]},

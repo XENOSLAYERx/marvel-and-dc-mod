@@ -68,6 +68,7 @@ def collect():
         "recipes": set(),
         "features": set(),
         "structures": set(),
+        "item_texture_paths": {},
     }
 
     for path in walk_json(BP):
@@ -96,6 +97,8 @@ def collect():
 
     item_tex = load_json(os.path.join(RP, "textures", "item_texture.json"))
     reg["item_textures"] = set(item_tex["texture_data"].keys())
+    reg["item_texture_paths"] = {
+        k: v["textures"] for k, v in item_tex["texture_data"].items()}
     terrain_tex = load_json(os.path.join(RP, "textures", "terrain_texture.json"))
     reg["terrain_textures"] = set(terrain_tex["texture_data"].keys())
 
@@ -131,16 +134,36 @@ def collect():
 
 
 def check_items(reg):
+    """Icons must use the 1.21.40+ spelling.
+
+    The legacy `{"texture": ...}` form parses without complaint on modern
+    clients but yields no icon at all, so every item silently renders as the
+    missing-texture checkerboard. Reject it outright rather than let it ship.
+    """
     for path in walk_json(os.path.join(BP, "items")):
-        data = load_json(path)["minecraft:item"]
+        raw = load_json(path)
+        data = raw["minecraft:item"]
         ident = data["description"]["identifier"]
         icon = data["components"].get("minecraft:icon")
         if not icon:
             err(f"item {ident}: no icon component")
             continue
-        key = icon["texture"] if isinstance(icon, dict) else icon
+        if not isinstance(icon, dict) or "textures" not in icon:
+            err(f"item {ident}: minecraft:icon must be "
+                f'{{"textures": {{"default": ...}}}} on 1.21.40+, got {icon!r}')
+            continue
+        if "texture" in icon:
+            err(f"item {ident}: minecraft:icon still carries the legacy "
+                "'texture' key, which renders nothing on modern clients")
+        if raw["format_version"] < "1.21.40":
+            err(f"item {ident}: format_version {raw['format_version']} predates "
+                "the textures.default icon schema")
+        key = icon["textures"].get("default")
         if key not in reg["item_textures"]:
             err(f"item {ident}: icon '{key}' missing from item_texture.json")
+        rel = reg["item_texture_paths"].get(key)
+        if rel and not os.path.exists(os.path.join(RP, rel + ".png")):
+            err(f"item {ident}: icon file '{rel}.png' does not exist")
 
 
 def check_blocks(reg):

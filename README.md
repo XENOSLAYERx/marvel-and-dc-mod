@@ -37,6 +37,11 @@ device and open it with Minecraft.
 If a world was already open when you enabled the packs, leave and re-enter it so
 the scripts load.
 
+**Updating from an older version:** import the new `.mcaddon`, then in the
+world's pack list remove the old *Ultimate Marvel & DC Heroes* entry and add the
+new one. Minecraft keeps every imported version side by side, and a world will
+happily stay pinned to the stale copy otherwise.
+
 ---
 
 ## The core rule: suits grant powers

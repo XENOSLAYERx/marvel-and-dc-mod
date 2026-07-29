@@ -1,5 +1,5 @@
 {
-  "format_version": "1.20.80",
+  "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
       "identifier": "umdh:mother_box_core",
@@ -12,9 +12,13 @@
         "value": "\u00a76Mother Box Core"
       },
       "minecraft:icon": {
-        "texture": "umdh_mother_box_core"
+        "textures": {
+          "default": "umdh_mother_box_core"
+        }
       },
-      "minecraft:max_stack_size": 64,
+      "minecraft:max_stack_size": {
+        "value": 64
+      },
       "minecraft:tags": {
         "tags": [
           "umdh:material"

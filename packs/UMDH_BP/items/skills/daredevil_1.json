@@ -1,5 +1,5 @@
 {
-  "format_version": "1.20.80",
+  "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
       "identifier": "umdh:skill_daredevil_1"
@@ -9,9 +9,13 @@
         "value": "\u00a77Billy Club"
       },
       "minecraft:icon": {
-        "texture": "umdh_skill_daredevil_1"
+        "textures": {
+          "default": "umdh_skill_daredevil_1"
+        }
       },
-      "minecraft:max_stack_size": 1,
+      "minecraft:max_stack_size": {
+        "value": 1
+      },
       "minecraft:cooldown": {
         "category": "umdh_slot1",
         "duration": 1.5
